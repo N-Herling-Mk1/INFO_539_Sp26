@@ -1,0 +1,1245 @@
+<!doctype html>
+<html data-userprofile-context="{&quot;hasProfileCardAccess&quot;:true}" data-mathjax-context="{&quot;renderLatex&quot;:true,&quot;outputScale&quot;:1.5}" data-logging-endpoint="/d2l/lp/logger/provision?sessionToken=NjcyNSwxMjkwNDM" lang="en-US" data-lang-default="en-US" data-intl-overrides="{&quot;number&quot;:{&quot;patterns&quot;:{&quot;decimal&quot;:{&quot;negativePattern&quot;:&quot;-{number}&quot;},&quot;percent&quot;:{&quot;positivePattern&quot;:&quot;{number} %&quot;,&quot;negativePattern&quot;:&quot;-{number} %&quot;}},&quot;symbols&quot;:{&quot;decimal&quot;:&quot;.&quot;,&quot;group&quot;:&quot;,&quot;,&quot;negative&quot;:&quot;-&quot;,&quot;percent&quot;:&quot;%&quot;},&quot;groupSize&quot;:[0]},&quot;date&quot;:{&quot;hour24&quot;:false,&quot;calendar&quot;:{&quot;firstDayOfWeek&quot;:0,&quot;dayPeriods&quot;:{&quot;am&quot;:&quot;AM&quot;,&quot;pm&quot;:&quot;PM&quot;},&quot;months&quot;:{&quot;short&quot;:[&quot;Jan&quot;,&quot;Feb&quot;,&quot;Mar&quot;,&quot;Apr&quot;,&quot;May&quot;,&quot;Jun&quot;,&quot;Jul&quot;,&quot;Aug&quot;,&quot;Sep&quot;,&quot;Oct&quot;,&quot;Nov&quot;,&quot;Dec&quot;,&quot;&quot;],&quot;long&quot;:[&quot;January&quot;,&quot;February&quot;,&quot;March&quot;,&quot;April&quot;,&quot;May&quot;,&quot;June&quot;,&quot;July&quot;,&quot;August&quot;,&quot;September&quot;,&quot;October&quot;,&quot;November&quot;,&quot;December&quot;,&quot;&quot;]},&quot;days&quot;:{&quot;short&quot;:[&quot;Sun&quot;,&quot;Mon&quot;,&quot;Tue&quot;,&quot;Wed&quot;,&quot;Thu&quot;,&quot;Fri&quot;,&quot;Sat&quot;]}},&quot;formats&quot;:{&quot;dateFormats&quot;:{&quot;short&quot;:&quot;M/d/yyyy&quot;},&quot;timeFormats&quot;:{&quot;short&quot;:&quot;h:mm tt&quot;,&quot;medium&quot;:&quot;h:mm tt&quot;,&quot;full&quot;:&quot;h:mm tt ZZZ&quot;}}}}" data-oslo="{&quot;batch&quot;:&quot;/d2l/api/oslo/1/batch&quot;,&quot;collection&quot;:&quot;/d2l/api/oslo/1/collection&quot;,&quot;version&quot;:&quot;W/\&quot;20.26.4.24198.639110352826652433\&quot;&quot;}" data-timezone="{&quot;name&quot;:&quot;United States - Phoenix&quot;,&quot;identifier&quot;:&quot;America/Phoenix&quot;}" data-terminology="{&quot;outcomes&quot;:&quot;outcomes&quot;,&quot;educator&quot;:&quot;teacher&quot;,&quot;moduleHierarchy&quot;:&quot;module&quot;}" data-app-version="20.26.4" dir="ltr" data-telemetry-endpoint="https://prd.us-east-1.telemetryservice.brightspace.com/api/events/" data-cdn="https://s.brightspace.com/apps/brightspace/20.26.4.24198/" data-global-context="{&quot;orgUnitId&quot;:&quot;1705569&quot;,&quot;orgId&quot;:&quot;6725&quot;,&quot;userId&quot;:&quot;129043&quot;}" data-he-context="{&quot;activeOrgEnrollment&quot;:true,&quot;applySandboxing&quot;:false,&quot;bcsansFontAllowed&quot;:false,&quot;contentStyler&quot;:false,&quot;contentStylerCssOverride&quot;:&quot;&quot;,&quot;disablePointerEvents&quot;:true,&quot;enableLmsPathChecking&quot;:true,&quot;generativeAIEndpoint&quot;:&quot;&quot;,&quot;h5pContext&quot;:null,&quot;h5pLtiDeploymentLinkId&quot;:null,&quot;insertElement&quot;:false,&quot;insertPractice&quot;:false,&quot;layouts&quot;:false,&quot;mathRenderScale&quot;:1.5,&quot;maxFileSize&quot;:2147483648,&quot;mentions&quot;:true,&quot;orgUnitId&quot;:&quot;1705569&quot;,&quot;orgUnitPath&quot;:&quot;/content/enforced/1705569-108-2261-1CSCDATAINFOISTALING439539001/&quot;,&quot;pasteFormatting&quot;:&quot;prompt&quot;,&quot;sourceEditable&quot;:true,&quot;uploadFiles&quot;:false,&quot;useNewTinyMCEVersion&quot;:false,&quot;viewFiles&quot;:false,&quot;wmodeOpaque&quot;:true}" data-css-vars="{&quot;--d2l-branding-primary-color&quot;:&quot;#0c234b&quot;}">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Term project - CSC/DATA/INFO/ISTA/LING 4/539 Statistical NLP (Spr 26) in person - University of Arizona</title>
+		<link rel="preconnect" href="https://s.brightspace.com/lib/bsi/2026.4.226/" crossorigin>
+		<link rel="dns-prefetch" href="https://s.brightspace.com/lib/bsi/2026.4.226/">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/bsi-unbundled.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/floating-buttons.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/icon.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/html-block.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/d2l-rubric.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/htmleditor.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/navigation.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/navigation-main-header.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/navigation-button-icon.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/navigation-link-icon.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/navigation-separator.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/navigation-link-image.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/navigation-dropdown-button-icon.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/dropdown-content.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/navigation-dropdown-button-custom.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/d2l-profile-image-base.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/navigation-main-footer.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/dropdown.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/dropdown-menu.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/menu.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/menu-item.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/menu-item-link.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/navigation-band.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/button-icon.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/menu-item-separator.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/breadcrumbs.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/breadcrumb.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/breadcrumb-current-page.js" as="script" crossorigin="anonymous">
+		<script>
+		(function(){var client;var errors = [];window.addEventListener('d2l-logging-loaded', function(e) {client = e.detail.createClient('uncaught-errors', { shouldThrottle: true });if (errors.length > 0) {client.legacyErrorBatch(errors);}});var handleError = function(data) {if (!data.message) return;if (data.error && data.error.stack && (data.error.stack.includes('/content/') || data.error.stack.includes('/shared/'))) return;if (client) {client.legacyError(data.message, data.source, data.lineno, data.colno, data.error);} else {errors.push(data);}};window.addEventListener('error', function(e) {handleError({ message: e.message, source: e.source, lineno: e.lineno, colno: e.colno, error: e.error });});window.addEventListener('unhandledrejection', function(e) {handleError({message: e.reason ? (e.reason.message ? e.reason.message : e.reason) : '',error: e.reason});});})();
+		(function(){try { localStorage.setItem('XSRF.Token','DKx1kILh1theSb4BFpVgjiWIMgVSCgX5');localStorage.setItem('Session.UserId','129043');} catch(e) {}})();
+		(function(){if(window['FontFace'] === undefined) { window.d2lFontsLoaded = true; return; }window.d2lFontsLoaded = false;Promise.all(['400','700'].map(function(w) {return new FontFace('Lato','url(https://s.brightspace.com/lib/fonts/0.6.1/assets/Lato-' + w + '.woff2) format("woff2")', {style:'normal',weight: w}).load();})).then(function() {window.d2lFontsLoaded = true;if(window['D2L'] && window.D2L['FontsLoaded']) { window.D2L.FontsLoaded(); }});})();
+		(function(){
+				D2L = window.D2L || {}; D2L.LP = D2L.LP || {}; D2L.LP.Web = D2L.LP.Web || {}; D2L.LP.Web.UI = D2L.LP.Web.UI || {};
+				D2L.LP.Web.UI.Flags = {
+					ListedFlags: {"ACC-4-alternate-formats":false,"ACC-5-dashboard":false,"award-enable-copy-workflow":false,"awards-increase-string-fields-length":true,"LURV-6105-update-public-awards-fields":true,"awards-summary-date-localization-fix":true,"create-space-experimental-brightspace-object-types":false,"MAV-5508-welcome-widget-create-new":true,"ipsis-sourcesystem-migration":true,"ipsis-provider-oldstandardcsv":false,"ipsis-oneroster-csv-powerschool":false,"ipsis-oneroster-full-sync-implicit-unenrollments":false,"ipsis-esb-lis":false,"hyrl-611-ilp-user-sourcedid-update":false,"f17778-oneroster-psur":false,"f19471-gg4l-oneroster-grades-passback":true,"hyrl-1999-oneroster-rest-1p2":false,"hyrl-2561-ipsis-lms-invoke-aws-lambdas":true,"hyrl-2962-cancel-batch":false,"hyrl-3638-user-default-inactive-option":true,"hyrl-3587-hylia-data-pond":false,"F16988-add-to-calendar":true,"advanced-assessments-groups":true,"PHNX-2361-lti-activity-usage":false,"nim-3228-ce-multi-eval-tab-skeleton-fix":true,"nim-5386-modify-activity-display-return-to":true,"nim-5487-fix-assigned-actor-counts":true,"nim-5395-update-org-unit-id-on-activity-iteration":true,"nim-5243-consolidate-evaluator-and-publisher-patch-actions":true,"nim-5229-add-targeted-class-to-explicit-evaluation-subentities":true,"PHNX-3264-unavailable-content-visibility-setting":true,"F18735-lti-special-access-ui-feature-flag":false,"F19162-enable-content-face-releaseconditions":true,"F21912-enable-content-face-competencies":true,"F19163-enable-content-face-standards":true,"IDCS-15-edit-content-file-descriptions":true,"PHNX-1554-enable-refactored-completion-summary":true,"PHNX-2629-access-unlimited-depth":true,"IDCS-283-edit-lti-descriptions":true,"EP-1169-use-content-search":true,"EP-1097-edit-scorm-descriptions":true,"EP-1432-enable-description-scrolling-hovering":true,"EP-1580-enable-url-updating-in-lessons-next-prev":true,"PHNX-2357-user-guided-grade-associations":true,"PHNX-2649-lessons-course-overview":true,"PHNX-3198-respect-availability-window":true,"PHNX-3065-lessons-quicklink-current-window-navigation":true,"PHNX-2766-lazy-load-content":true,"PHNX-2988-lessons-full-date-tooltip-and-aria":true,"PHNX-3063-support-availability-types":true,"PHNX-4040-improved-file-topic-uploader":false,"PHNX-3190-valence-get-user-topic-completions-ignores-classlist-presence":true,"EP-1454-enable-module-level-outcome-alignment":false,"MAV-5811-practice-subpath-course-import":true,"usa-1243-discussions-due-date":true,"lti-asset-processor-groups":false,"FED-3067-Annual-Consumption":true,"cpd-add-record-from-award":true,"cpd-utc-dates":true,"cpd-default-attachments":true,"cpd-save-targets-dialog":true,"LURV-6016-CPD-Submission-Alert":true,"nim-3661-new-alerts-on-incorrect-file-extenstion-assignment-submission":true,"fed-54-in-progress":false,"FED-4668-lift-outcomes":true,"FED-4649-content-gen-import-expand":true,"FED-4285-content-templates":true,"LUMI-275-full-screen":false,"LUMI-276-split-view":false,"HAI-1593-content-picker-quiz":true,"HAI-1591-content-picker-ideas":true,"HAI-1592-content-picker-summary":true,"HAI-1821-content-picker-lss":true,"HAI-596-Interventions":true,"HAI-2303-lcg-bulk-template":true,"FED-6732-quiz-custom-instructions":true,"FED-6876-idea-custom-instructions":true,"rpc-recalculate-all-users-fix":true,"oad-include-asn":true,"EP-1443-enable-lightcast-skills":false,"rename-programs-to-outcome-sets":true,"outcome-sets-organization":true,"outcomes-set-course-dataset":true,"outcomes-set-org-dataset":true,"EP-1420-enable-createspace-picker":false,"outcome-sets-scales":false,"de44716-lti-iframe-resize-limit":false,"lti-apps":false,"uce-eula-dialog":true,"BORG-4318-hide-quiz-question-points":true,"BORG-5230-zero-point-questions":true,"BORG-6211-jobify-survey-export":true,"BORG-5429-Hotspot-Question-Type":false,"BORG-3975-quizzing-h5p-improvements":false,"BORG-6738-shared-question-components":false,"BORG-5624-question-pools-validate-numquestions":true,"BORG-5894-Incorrect-Filter-and-Feedback-Field-Update":true,"EP-1126-edit-lor-descriptions":true,"FED-2493-Docs-PDF":true,"HAI-2170-study-notebook":false,"shield-14201-update-prismjs-1-30":true,"MAV-5203-createspace-h5p-library":false,"GAUD-9398-make-backdrop-inert":false,"GAUD-7355-tooltip-popover":true,"GAUD-9530-exclude-sticky-columns-from-scroll-calculations":true,"GAUD-7146-tabs-new-structure":true,"GAUD-8351-dialog-resize-telemetry":true,"PHNX-3234-dialog-alignment-fix":true,"legacy-fullscreen-dialog-handle-fix":true,"AUT-3935-Grades-Formula-Dialog-Fix":true,"GAUD-8697-card-badge-center-flag":true,"lurv-6209-user-merge":true,"rubrics-clear-selections-option-and-menu-improvements":true,"unique-reoffer-code":true,"AUT-3866-Courses-Load-More":true,"MAV-5177-source-courses-in-createspace":false,"MAV-4591-welcome-window-no-context-override":false,"MAV-5258-mpw-profile-dropdown":true,"MAV-5974-hwep-delete-config-button":false,"coi-discover-improvements":false,"shield-4811-enter-grades-scrolling-fix":false,"PHNX-4309-iframe-modal-dialog-zindex-fix":true,"workforce-learning-groups":false,"scheduled-learning":false},
+					Flag: function(feature, defaultValue) {
+						const featureValue = D2L.LP.Web.UI.Flags.ListedFlags[feature];
+						return featureValue !== undefined ? featureValue : defaultValue;
+					}
+				};
+			})();
+		</script>
+		<link rel="icon" href="/d2l/lp/web/faviconView?variant=0&amp;version=1" />
+		<link rel="stylesheet" type="text/css" href="https://s.brightspace.com/lib/bsi/2026.4.226/bsi.css" />
+		<link rel="stylesheet" type="text/css" href="https://s.brightspace.com/apps/brightspace/20.26.4.24198/web-packages/D2L.LP.Web.Core.css" />
+		<style>
+			html { font-size:20px; }
+			html { --d2l-branding-primary-color: #0c234b; }
+		</style>
+		<link rel="stylesheet" type="text/css" href="/d2l/lms/dropbox/static/include/dropboxuser.css?v=20.26.4.24198" />
+		<style>
+			.cDark { background-color:#0c234b;}
+			.cDark a, .cDark a:link, .cDark a:visited, .cDark a:hover {color:#ffffff;font-weight:normal;}
+			.cLight { background-color:#395180;}
+			.cLight a, .cLight a:link, .cLight a:visited, .cLight a:hover {color:#ffffff;font-weight:normal;}
+			.cSoft { background-color:#e7e9ed;}
+			.cSoft a, .cSoft a:link, .cSoft a:visited, .cSoft a:hover {color:#666666;font-weight:normal;}
+			.d2l-branding-navigation-background-color {background-color: #FFFFFF;}
+			.d2l_1_6_628 {margin:10px;}
+			.d2l_1_28_930 {width:500px;}
+			.d2l_1_29_736 {background-position:left top;}
+			.d2l_1_30_572 {padding:1em;}
+			.d2l_1_31_743 {background-image:url('https://s.brightspace.com/lib/bsi/2026.4.226/images/tier1/alert.svg');}
+			.d2l_1_32_224 {background-position:right top;}
+			.d2l_1_33_184 {padding-right:31px;}
+			.d2l_1_34_931 {min-height:18px;}
+			.d2l_1_35_555 {background-image:url('https://s.brightspace.com/lib/bsi/2026.4.226/images/tier1/check.svg');}
+			.d2l_1_36_244 {padding:3.4em;}
+			.d2l_1_37_156 {margin-bottom:10px;}
+		</style>
+		<script>
+			var Global = {OrgUnitId:1705569,OrgId:6725,OrgName:'University of Arizona',OrgUnitName:'CSC\/DATA\/INFO\/ISTA\/LING 4\/539 Statistical NLP (Spr 26) in person',OrgUnitCode:'108-2261-1 CSC DATA INFO ISTA LING 439 539 001',OrgUnitTypeId:3,OrgDefinedId:'23294902',OrgUnitPath:'\/content\/enforced\/1705569-108-2261-1CSCDATAINFOISTALING439539001\/',FirstName:'Nathan',LastName:'Herling',UserName:'nth',UserId:129043,RoleId:439,RoleCode:'Student',ImageSetId:0,ImageVersion:'20.26.4.24198',AssemblyVersion:'20.26.4.24198',Language:{LanguageId:1,LanguageVersion:'20.26.4.24198'},Culture:{IsRightToLeft:0},};
+			var BrowserInfo = {browserType:'Chrome',Type:10,MajorVersion:147,MinorVersion:0};
+		</script>
+		<script src="https://www.googletagmanager.com/gtag/js?id=G-CXYWWYJJ6X"></script>
+		<script>
+		
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push( arguments ); }
+gtag('js', new Date());
+gtag('config', 'G-CXYWWYJJ6X');
+		</script>
+		<script src="https://s.brightspace.com/lib/jquery/3.7.1/jquery.min.js"></script>
+		<script src="https://s.brightspace.com/lib/jqueryui/1.13.2/jquery-ui.min.js"></script>
+		<script src="https://s.brightspace.com/lib/bsi/2026.4.226/bsi.js"></script>
+		<script>
+		window.__elasticRumOnload = function() {if (!window['elasticApm']) return;var apm = elasticApm.init({serviceName: 'LMS',serverUrl: 'https://d2l-elasticrum.apm.us-east-1.aws.cloud.es.io/',transactionSampleRate: 0.1,disableInstrumentations: ['xmlhttprequest','fetch','eventtarget','history']});apm.addLabels({ "orgName": "academic"});apm.addLabels({ "instanceName": "arizona"});};
+		</script>
+		<script async="async" onload="window.__elasticRumOnload()" src="https://s.brightspace.com/lib/elastic-apm-rum/5.14.0/elastic-apm-rum.umd.min.js"></script>
+		<script src="https://s.brightspace.com/apps/brightspace/20.26.4.24198/web-packages/D2L.LP.Web.Core.js"></script>
+		<script>
+		window.BSE = [{ "url":"https://extensions.api.brightspace.com/a8da974b-c0e2-4e62-bc3d-728af266369c%2Fv5%2FEmbedded+Visualizer", "configs":{"ServerURL": "https://panorama-api.yuja.com","PanoramaID": "56b17e28dfe7fed18a938394490820e45d2a4a3ce44630e81b5ce3a9aabc6f25","CDNURL": "https://cdn-panorama.yuja.com"}}];
+		</script>
+		<script>
+			D2L.Serialization.JsonDeserializerMin.Deserialize(["8aad8926979d43a9aef564974951ab8e",375,0,[{}],[[]],[[["action",[[["redt_comments"],["ctl_21"],"Text Submission",0]]]]],[[],0],["^([\\(-]*(([01234567890123456789]+))(\\.[01234567890123456789]+)?[\\)-]*)$|^([\\(-]*[01234567890123456789]*\\.?[01234567890123456789]+[\\)-]*)$","^([\\(-]*(([01234567890123456789]+))[\\)-]*)$|^([\\(-]*[01234567890123456789]+[\\)-]*)$",0,".",1,"-",",",["0","1","2","3","4","5","6","7","8","9"],"%",0,0,0,[0]],[],0,{"ClassName":"D2L.Util.DateTime","Year":2026,"Month":5,"Day":1,"Hour":0,"Minute":44,"Second":41,"Millisecond":610}],D2L.UI);
+			D2L.Language.InitLang({'standard.buttons':{'btnadd':'Add','btnreset':'Reset','btnreplace':'Replace','btnrename':'Rename','btnremoveselected':'Remove Selected','btnremove':'Remove','btnrefresh':'Refresh','btnrecord':'Record','btnpublishprocessing':'Publishing...','btnpublish1':'Publish','btnpublish':'Publish to LOR','btnproceed':'Proceed','btnprint':'Print','btnprevious':'Previous ','btnpreview':'Preview','btnoverwrite':'Overwrite','btnokay':'OK','btnok':'OK','btnresetprocessing':'Resetting...','btnretract':'Retract','btnreturn':'Return','btnrevert':'Undo Unsaved Changes','btnupload':'Upload','btnupdateprocessing':'Updating...','btnupdate':'Update','btnsubmit':'Submit','btnstart':'Start','btnskip':'Skip','btnshowall':'Show All','btnset':'Set','btnno':'No','btnsend':'Send','btnsearch':'Search','btnsaveprocessing':'Saving...','btnsavedraft':'Save Draft','btnsaveandnew':'Save and New','btnsaveandcopy':'Save and Copy','btnsaveandclose':'Save and Close','btnsave':'Save','btnrun':'Run','btnselectcurrentfolder':'Select Current Folder','btnnext':'Next','btnnew':'New','btnlistall':'List All','btnclearlist':'Clear List','btnclearchanges':'Clear Changes','btnclearall':'Clear All','btnclear':'Clear','btnchangepassword':'Change Password','btnchangelanguage':'Change Language','btnchange':'Change','btncancelprocessing':'Canceling...','btnclose':'Close','btncancel':'Cancel','btnback':'Back','btnapplyprocessing':'Applying...','btnapply':'Apply','btnadmin':'Admin','btnaddselected':'Add Selected','btnaddprocessing':'Adding...','btnaddanother':'Add Another','btnaddandnew':'Add and New','btnbrowse':'Browse','btnview':'View','btnconfirm':'Confirm','btncopy':'Copy','btninsert':'Insert','btnimport':'Import','btnhome':'Home','btnhistory':'History','btngoback':'Go Back','btngo':'Go','btnfinish':'Finish','btnexport':'Export','btncontinue':'Continue','btnedit':'Edit','btndontsave':'Don\u0027t Save','btndone':'Done','btndeleteselected':'Delete Selected','btndeleteprocessing':'Deleting...','btndelete':'Delete','btncustomize':'Customize','btncreateprocessing':'Creating...','btncreate':'Create','btndownload':'Download','btnyes':'Yes'},'framework.dialog':{'altclosedialog':'Close this Dialog','altjumpbottom':'Jump to bottom of [0] dialog','altjumptop':'Jump to top of [0] dialog','altresizedialog':'Resize this Dialog','lblsaveconfirmationprimary':'This page has been edited.','lblsaveconfirmationsecondary':'Do you want to save the changes?','titconfirmation':'Confirmation','titerror':'Error','titinformation':'Information','titinputrequested':'Choose a Value','titprocessing':'Processing...','titsavechanges':'Save Changes','titwarning':'Warning'},'framework.messagearea':{'hdrerrors':'Errors','lblstatus7':'Exported successfully','lblstatus6':'Imported successfully','lblstatus5':'Copied successfully','lblstatus4':'Reordered successfully','lblstatus3':'Created successfully','lblstatus2':'Deleted successfully','lblstatus17':'Restored successfully','lblstatus8':'Moved successfully','lblstatus16':'Rubric saved - Grade not published since the course end date is in the past','lblstatus14':'Rubric saved - Grade not published since the course is in an in-active state','lblstatus13':'Sent successfully','lblstatus12':'Unenrolled successfully','lblstatus11':'Enrolled successfully','lblstatus10':'Removed successfully','lblstatus1':'Saved successfully','lblerrors':'There were [0] error(s) found in the information you submitted:','lblstatus15':'Rubric saved - Grade not published since the course start date is in the future','lblstatus9':'Added successfully'},'framework.validation':{'dateinvalid':'{subject} is an invalid date.','invalidemailfield':'Invalid email address','invalidurlfield':'Invalid URL','lessthaninvalid':'The value supplied for [0] is greater than the maximum value allowed.','listempty':'[0] list cannot be empty.','notnull':'The value supplied for [0] cannot be null.','numberbetweenbothinclusive':'{subject} must be greater than or equal to [0] and less than or equal to [1].','numberbetweenmaxinclusive':'{subject} must be greater than [0] and less than or equal to [1].','numberbetweenmininclusive':'{subject} must be greater than or equal to [0] and less than [1].','numberbetweennoneinclusive':'{subject} must be greater than [0] and less than [1].','numberhigher':'{subject} must be a number greater than [0].','numberhigherinclusive':'{subject} must be a number greater than or equal to [0].','numberlower':'{subject} must be a number less than [0].','numberlowerinclusive':'{subject} must be a number less than or equal to [0].','paddinginvalid':'The value supplied for [0] cannot contain leading or trailing whitespace.','integerinvalid64':'{subject} must be a valid integer between [0] and [1].','pathcontainsbadchars':'[0] cannot contain the following characters: <, >, :, \", \\, |, ?, *, %, &, #, \u0027, spaces, or newlines','pathdirendsinspace':'[0] cannot contain a directory name that ends in a space','pathempty':'[0] cannot be empty','pathmustendwithslash':'[0] must end with a slash','pathmuststartwithslash':'[0] must start with a slash','pathnull':'[0] cannot be null','pathtoolong':'[0] cannot be more than 255 characters long','rangemaxinvalid':'[0] was greater than the maximum value allowed.','rangemininvalid':'[0] was less than the minimum value allowed.','regexinvalid':'[0] did not pass the regular expression used for validation.','required':'{subject} is required.','requiredfield':'[0] is required.','roleinvalid':'The role provided does not exist.','stringmaxcharacters':'{subject} cannot have more than [0] characters.','stringmaxcharactersnew':'[0] cannot have more than [1] characters.','pathdirendsindot':'[0] cannot contain a directory name that ends in a dot','integerinvalid32':'{subject} must be a valid integer between [0] and [1].','integerinvalid':'{subject} must be a valid integer.','inputnumberrangeminexclusive':'Number must be greater than [0] and less than or equal to [1].','daterangeendinvalid':'{subject} has an invalid end date.','daterangeinvalid':'{subject} is an invalid date range. Start date must be before end date.','daterangeinvalidnosubject':'[0] is an invalid date range. Start date must be before end date.','daterangemaxinvalid':'[0] is after the maximum date allowed. Maximum date allowed: [1].','daterangemininvalid':'[0] is before the minimum date allowed. Minimum date allowed: [1].','daterangestartinvalid':'{subject} has an invalid start date.','decimalinvalid':'{subject} must be a valid number.','decimalinvalidrange':'{subject} must be a valid number between [0] and [1].','defaultlabel':'Number','defaultsubject':'Field','emailinvalid':'{subject} is not a valid email address.','equalsinvalid':'The value supplied for [0] does not match the expected value.','filenameinvalid':'{subject} may not end with a \u0027.\u0027 character and may not contain: [0]','filenamereserved':'{subject} is a reserved file name.','filesetfilenametoolong':'{subject}\u0027s file name cannot exceed [0] characters.','filesetfilenametoolong1':'The length of a file name cannot exceed [0] characters.','filesetfilenametoolong2':'Would you like to truncate file names that exceed this limit?','inputnumberrangemaxexclusive':'Number must be greater than or equal to [0] and less than [1].','inputnumberrangeinclusive':'Number must be greater than or equal to [0] and less than or equal to [1].','inputnumberrangeexclusive':'Number must be greater than [0] and less than [1].','inputnumbermininclusive':'Number must be greater than or equal to [0].','inputnumberminexclusive':'Number must be greater than [0].','inputnumbermaxinclusive':'Number must be less than or equal to [0].','stringmincharacters':'[0] cannot have less than [1] characters.','inputnumbermaxexclusive':'Number must be less than [0].','genericinvalid':'{subject} is invalid.','foldernamereserved':'{subject} is a reserved folder name.','foldernameinvalid':'{subject} may not end with a \u0027.\u0027 character, and may not contain: [0]','filesetrestrictedextension':'{subject} has a restricted extension.','filesetmaxtotalfilesizeexceeded':'{subject} is nearing the maximum file capacity. You have [0] of storage left. Remove one or more files and retry.','filesetinvalidextension':'{subject} does not have a valid extension. It must be one of: [0].','greaterthaninvalid':'The value supplied for [0] is less than the minimum value allowed.','stringnullvalue':'[0] cannot be a null value.'}},{'standard.misc.txtloading':'Loading...','standard.misc.txtcopyright':'Powered by D2L Incorporated'});
+			D2L.Language.InitImg({'framework.messagearea':{'actstatus11':["0\/Framework.MessageArea.actStatus11.gif"],'actstatus12':["0\/Framework.MessageArea.actStatus12.gif"],'actstatus13':["0\/Framework.MessageArea.actStatus13.gif"],'actstatus3':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/file-document.svg",18],'actstatus6':["0\/Framework.MessageArea.actStatus6.gif"],'actstatus7':["0\/Framework.MessageArea.actStatus7.gif"]},'shared.main':{'actexempt':["0\/Shared.Main.actExempt.png"],'actrestore':["0\/Shared.Main.actRestore.gif"],'actreports':["0\/Shared.Main.actReports.gif"],'actreorder':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/reorder.svg",18],'actremovegrey':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/close-default.svg",18],'actremovedisabled':["0\/Shared.Main.actRemoveDisabled.gif"],'actremove':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/close-default.svg",18],'actrefresh':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/refresh.svg",18],'actrecalculate':["0\/Shared.Main.actRecalculate.gif"],'actquicklink50x50':["0\/Shared.Main.actQuickLink50x50.png",50],'actquicklink':["0\/Shared.Main.actQuickLink.png"],'actpush':["0\/Shared.Main.actPush.gif"],'actprint':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/print.svg",18],'actpreviewdisabled':["0\/Shared.Main.actPreviewDisabled.gif"],'actpreview':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/preview.svg",18],'actpager':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/messages.svg",18],'actmoveupdisabled':["0\/Shared.Main.actMoveUpDisabled.gif"],'actmoveup':["0\/Shared.Main.actMoveUp.gif"],'actrestore_v2':["0\/Shared.Main.actRestore_v2.png"],'actmovetodisabled':["0\/Shared.Main.actMoveToDisabled.gif"],'actsave':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/save.svg",18],'actshared':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/share.svg",18],'tbeventlog':["0\/Shared.Main.tbEventLog.gif",24],'tbeditperm':["0\/Shared.Main.tbEditPerm.gif",24],'tbdelete':["0\/Shared.Main.tbDelete.gif",24],'tbbulletlist':["0\/Shared.Main.tbBulletList.gif",24],'infprocessing':["0\/Shared.Main.infProcessing.gif",8,110],'infpixel':["0\/Shared.Main.infPixel.gif",1],'infinfodisabled':["0\/Shared.Main.infInfoDisabled.gif"],'infinfo':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/help.svg",18],'infincorrect':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/close-small.svg",18],'infcorrect':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/check.svg",18],'infconditionalreleasedlight':["0\/Shared.Main.infConditionalReleasedLight.png"],'infconditionalreleased':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/release-conditions.svg",18],'infcheckblack':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/check.svg",18],'actview':["0\/Shared.Main.actView.png"],'actstats':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/reports.svg",18],'actspellcheck':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/spellcheck.svg",18],'actshow':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/arrow-expand.svg",18],'actsettings':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/gear.svg",18],'actmoveto':["0\/Shared.Main.actMoveTo.gif"],'actmoveobject':["0\/Shared.Main.actMoveObject.gif"],'actmoveleft':["0\/Shared.Main.actMoveLeft.gif"],'acteditmultiple':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/edit-bulk.svg",18],'actedithtmldisabled':["0\/Shared.Main.actEditHtmlDisabled.gif"],'actedithtml':["0\/Shared.Main.actEditHtml.gif"],'acteditdisabled':["0\/Shared.Main.actEditDisabled.gif"],'actedit':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/edit.svg",18],'actdownload':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/download.svg",18],'actdeletedisabled':["0\/Shared.Main.actDeleteDisabled.png"],'actdelete':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/delete.svg",18],'actcustomize':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/style.svg",18],'actcopy':["0\/Shared.Main.actCopy.png"],'actcollapsed':["0\/Shared.Main.actCollapsed.png"],'actclear':["0\/Shared.Main.actClear.gif"],'actcheckmultiple':["0\/Shared.Main.actCheckMultiple.gif"],'actcancel':["0\/Shared.Main.actCancel.gif"],'actbrowse':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/chevron-right.svg",18],'actadddisabled':["0\/Shared.Main.actAddDisabled.gif"],'actadd':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/plus-default.svg",18],'acteditmultipledisabled':["0\/Shared.Main.actEditMultipleDisabled.gif"],'acteditsmall':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/edit.svg",18],'actemail':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/email.svg",18],'acteventlog':["0\/Shared.Main.actEventLog.gif"],'actmovedowndisabled':["0\/Shared.Main.actMoveDownDisabled.gif"],'actmovedown':["0\/Shared.Main.actMoveDown.gif"],'actlocked':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/lock-locked.svg",18],'actloadinglg':["0\/Shared.Main.actLoadingLg.gif",24],'actloadinglarger':["0\/Shared.Main.actLoadingLarger.gif",64],'actloading':["0\/Shared.Main.actLoading.gif"],'acthide':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/arrow-collapse.svg",18],'acthelp_delete':["0\/Shared.Main.actHelp_delete.gif"],'tbnewdoc':["0\/Shared.Main.tbNewDoc.gif",24],'acthelp':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/help.svg",18],'actgopreviousdisabled':["0\/Shared.Main.actGoPreviousDisabled.gif"],'actgoprevious':["0\/Shared.Main.actGoPrevious.gif"],'actgonextdisabled':["0\/Shared.Main.actGoNextDisabled.gif"],'actgonext':["0\/Shared.Main.actGoNext.gif"],'actgoback':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier2\/chevron-left.svg",24],'actfullscreen':["0\/Shared.Main.actFullscreen.png"],'actexport':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/export.svg",18],'actexpanded':["0\/Shared.Main.actExpanded.png"],'actgrade':["https:\/\/s.brightspace.com\/lib\/bsi\/2026.4.226\/images\/tier1\/grade.svg",18],'tbsystemlogcmc':["0\/Shared.Main.tbSystemLogCmc.png"]}},{});
+			function d2l_Onload() {
+				D2L.WebComponentsReady.then(function() {
+					UI.OnPageLoad().Trigger();
+					D2L.C('hfgFolderInformation','ctl_4');
+					D2L.C('activitiesPropertyGroup_2409408','ctl_11');
+					OnLoad();
+					D2L.Control.RichEdit.Initialize('REDT_comments','');
+					FormManager.SetSaveConfirmation('DoUpload');
+					
+				});
+			}
+			function d2l_Onunload() {
+				UI.OnPageUnload().Trigger();
+				D2L.GarbageCollection.Dispose();
+			}
+		</script>
+		<script>
+		function DownloadToZip( dwType, aparam, funcGetList ) {
+	var pZip = new d2l_Popup();
+	pZip.height = 350;
+	pZip.width = 750;
+	pZip.title = 'Downloading Files';
+	pZip.bodySource = '/d2l/lms/dropbox/download_files.d2l';
+	pZip.queryString = 'ou=1705569&db=2409408&dwt=' + dwType + '&addp=' + aparam + '&fn=' + funcGetList;
+	pZip.AddCloseButton();
+	pZip.Open();
+}
+
+function IsFileEpArtifact( fileId ) {
+    return new Promise( function( resolve ) {
+        D2L.Rpc.Create('IsFileEpArtifact',
+            function( response ) {
+                resolve( response.GetResult() );
+            }, '/d2l/lms/dropbox/rpc/rpc_functions.d2l').Call( fileId );
+    });
+}
+
+function GetDownloadSubmissionUrl( dropboxId, fileId, entityId, submissionId ) {
+	return new Promise( function( resolve ) {
+		D2L.Rpc.Create( 'GetDownloadSubmissionUrl', function( response ) {
+			resolve( response.GetResult() );
+		}, '/d2l/lms/dropbox/rpc/rpc_functions.d2l').Call( dropboxId, fileId, entityId, submissionId );
+	} );
+}
+
+function DownloadLink(submissionId, linkId, linkUrl) {
+	var callBack = function(rpcResponse) {
+		if (rpcResponse.GetResponseType() == D2L.Rpc.ResponseType.Success) {
+			var controlId = 'L' + linkId;
+			SetAttachmentAsRead( controlId );
+
+			var ni = new D2L.NavInfo();
+			ni.SetNavigation( linkUrl.replace('&amp;', '&') );
+			ni.SetTarget( '_blank' + controlId );
+			Nav.Go( ni );
+		}
+	};
+	var rpc = D2L.Rpc.Create( 'UpdateLinkRead', callBack, '/d2l/lms/dropbox/rpc/rpc_functions.d2l' );
+	rpc.Call( 2409408, submissionId, linkId, true );
+}
+
+function DownloadFile(dropboxId, fileId, entityId, submissionId, dropboxTypeId) {
+	var callBack = function(rpcResponse) {
+		if (rpcResponse.GetResponseType() == D2L.Rpc.ResponseType.Success) {
+			SetFileAsRead('F' + fileId);
+			var ni = new D2L.NavInfo();
+			GetDownloadSubmissionUrl( dropboxId, fileId, entityId, submissionId )
+				.then( function( navigationUrl ) {
+                    ni.SetNavigation( navigationUrl );
+                    Nav.Go( ni );
+				} );
+		}
+	};
+	var rpc = D2L.Rpc.Create( 'UpdateFileRead', callBack, '/d2l/lms/dropbox/rpc/rpc_functions.d2l' );
+	rpc.Call( 2409408, fileId, true, dropboxTypeId, false );
+}
+
+function EvaluateSubmission(dropboxId, entityId, isLink, fileOrLinkId, submissionId, dropboxTypeId) {
+	var ni = new D2L.NavInfo();
+	ni.SetParam('db', dropboxId);
+	ni.SetParam('isLink', isLink)
+	ni.SetParam('fileOrLinkId', fileOrLinkId);
+	ni.SetParam('subId', submissionId);
+	ni.SetAction('Custom');
+	ni.SetActionParam('feedback,' + entityId + ',' + isLink + ',' + fileOrLinkId + ',' + submissionId + "," + dropboxTypeId);
+	ni.SetNavigation('/d2l/lms/dropbox/admin/mark/folder_submissions_users.d2l');
+	Nav.Go(ni);
+}
+
+function IsAttachmentFile(attachment) {
+	return attachment.id && !attachment.isLink;
+}
+
+function GetAttachmentFileId(attachment) {
+	return attachment.id;
+}
+
+function ParseAttachmentControlId(controlId) {
+    var match = controlId.match(/^\s*([fl]?)(\d+)(?:\.(\d+))?\s*$/i);
+	if (!match) {
+		return {};
+	}
+    var isLink = (match[1] || '').toLowerCase() === 'l';
+	return {
+		isLink: isLink,
+		controlId: match[1] + match[2],
+		id: match[2],
+		submissionId: match[3]
+	};
+}
+
+function SetReturnPointAndEvaluateOrDownload(
+    event,
+    dropboxId,
+    fileId,
+    entityId,
+    submissionId,
+    dropboxTypeId,
+    viewFeedback,
+    returnPointKey) {
+
+    event.preventDefault();
+
+    D2L.LP.Web.UI.Html.ReturnPoints.Set(returnPointKey);
+
+    IsFileEpArtifact(fileId)
+        .then( function ( isFileEpArtifact ) {
+        if (isFileEpArtifact) {
+			return GetDownloadSubmissionUrl( dropboxId, fileId, entityId, submissionId )
+                .then( function( navigationUrl ) {
+					var fln = UI.GetByName('fln_' + fileId)
+						|| UI.GetByName('fln_F' + fileId);
+					fln.SetNavigation( navigationUrl );
+					window.open( navigationUrl );
+				} );
+        }
+    }).then( function() {
+        if (viewFeedback.toLowerCase() == 'true') {
+            EvaluateSubmission(dropboxId, entityId, false, fileId, submissionId, dropboxTypeId);
+        } else {
+            DownloadFile(dropboxId, fileId, entityId, submissionId, dropboxTypeId);
+        }
+	} );
+}
+
+function SetReturnPointAndEvaluateOrDownloadLinkAttachment(dropboxId,
+	linkId,
+	linkUrl,
+	entityId,
+	submissionId,
+    dropboxTypeId,
+	viewFeedback,
+	returnPointKey) {
+
+	D2L.LP.Web.UI.Html.ReturnPoints.Set(returnPointKey);
+
+	if (viewFeedback.toLowerCase() == 'true') {
+		EvaluateSubmission(dropboxId, entityId, true, linkId, submissionId, dropboxTypeId);
+	} else {
+		DownloadLink(submissionId, linkId, linkUrl);
+	}
+}
+
+		</script>
+		<script>
+		function MarkAsComplete() {
+				Nav.SubmitAction( 'Custom' );
+			}
+
+			function MarkAsIncomplete() {
+				Nav.SubmitAction( 'Custom', 'setIncomplete' );
+			}
+			
+			function GeneratePreviewDialog(dialogTitle) {
+				var GeneratePreviewCallback = function(response) {
+					if (response.GetResponseType() == D2L.Rpc.ResponseType.Success) {
+						var result = JSON.parse(response.GetResult()[0]);
+						var previewDialog = new D2L.Dialog( 'previewDialog' );
+						previewDialog.SetSize('90%', '90%');
+						previewDialog.SetTitle( dialogTitle );
+						previewDialog.SetSrc(`/d2l/lms/dropbox/user/folder_submit_files_preview_submission.d2l?requestId=${result.RequestId}&conversionId=${result.ConversionId}`);
+						previewDialog.SetFooterText( new D2L.LP.Text.LangTerm('Dropbox.user\\folder_submit_files.txtConversionProblemSolution') );
+						previewDialog.Open();
+						previewDialog.m_footerTextNode.className = 'd2l-page-main-padding';
+					}
+				};
+				D2L.Rpc.CreatePost( 'GeneratePreview', GeneratePreviewCallback ).Call( );
+			}
+			
+			function UpdatePreviewable() {
+				const previewableFileExtensions = [
+					"doc", "docx", "rtf", "odt", "pages",
+					"ppt", "pps", "pptx", "ppsx", "odp",
+					"xls", "xlsx", "txt" ];
+					
+				let fileCount;
+				let fileControl;
+				let fileControlId;
+				if( UI.GetControl( 'FS_sFiles' ) || UI.GetControl( 'FU_sFiles' ) ) {
+					fileControl = UI.GetControl( 'FS_sFiles' ) || UI.GetControl( 'FU_sFiles' );
+					fileCount = fileControl.GetCount();
+				} else if (UI.GetControl( 'MFI_sFiles' ) != null) {
+					fileControl = UI.GetControl( 'MFI_sFiles' );
+					fileControlId = D2L.LP.Web.UI.Html.AbsoluteHtmlId.Create( "MFI_sFiles" );
+					fileCount = GetFIFileCount( fileControlId );
+				} else if (UI.GetControl( 'SFI_sFiles' ) != null) {
+					fileControl = UI.GetControl( 'SFI_sFiles' );
+					fileControlId = D2L.LP.Web.UI.Html.AbsoluteHtmlId.Create( "SFI_sFiles" );
+					fileCount = GetFIFileCount( fileControlId );
+				}
+
+				if (fileCount == 1) {
+					let singleFileExtension;
+					if (UI.GetControl( 'MFI_sFiles' ) || UI.GetControl( 'SFI_sFiles' )) {
+						let files = D2L.LP.Web.UI.Desktop.Controls.FileInput.GetFiles( fileControlId );
+						
+						let firstUnremovedFile = files.find( x => x.GetActionType() === 'Add' );
+						singleFileExtension = firstUnremovedFile?.GetFileName()?.split('.').pop().toLowerCase();
+					} else {
+						singleFileExtension = fileControl.Children().find( x=> !x.IsDeleted())?.GetFile().FileName?.split('.').pop().toLowerCase();
+					}
+					if (previewableFileExtensions.find( x => x === singleFileExtension)) {
+						UI.GetControl('BTN_GeneratePreview').SetIsDisplayed(true);
+						UI.GetControl('TB_conversionWarning').SetIsDisplayed(true);
+						return;
+					}
+				}
+				UI.GetControl('BTN_GeneratePreview').SetIsDisplayed(false);
+				UI.GetControl('TB_conversionWarning').SetIsDisplayed(false);
+			}
+			
+			function DownloadAttachedFiles( fileSetId ) {
+				DownloadToZip( 1, fileSetId, '' );
+			}
+			
+			function ShowTextSubmission() {
+				UI.GetControl('BTN_addTextSubmission').SetIsDisplayed(false);
+				UI.GetControl( 'PH_textSubmission' ).SetIsDisplayed(true);
+			}
+			
+			function DoUpload() {
+				if( isTextFileSubmission ){
+					let fileCount = 0;
+					if( UI.GetControl( 'FS_sFiles' ) || UI.GetControl( 'FU_sFiles' ) ) {
+						let fileControl = UI.GetControl( 'FS_sFiles' ) || UI.GetControl( 'FU_sFiles' );
+						fileCount = fileControl.GetCount();
+					} else if( UI.GetControl( 'MFI_sFiles' ) || UI.GetControl( 'SFI_sFiles' ) ) {
+						let id = UI.GetControl( 'MFI_sFiles' ) ? D2L.LP.Web.UI.Html.AbsoluteHtmlId.Create( "MFI_sFiles" ) :
+							D2L.LP.Web.UI.Html.AbsoluteHtmlId.Create( "SFI_sFiles" );
+						fileCount = GetFIFileCount( id );
+					}
+					
+					let isEmptyText = UI.GetControl('REDT_textSubmission').IsEmpty();
+				
+					if( fileCount == 0 && isEmptyText ){
+						UI.GetControl('PH_cantSubmitWithoutTextOrFile').SetIsDisplayed(true);
+					} else{
+						Upload();
+					}
+				} else {
+					Upload();
+				}
+			}
+			
+			function Upload() {
+				if( hasConfirm ) {
+					var HandleConfirm = function( response ) {
+						if( response.GetType() == D2L.Dialog.ResponseType.Positive ) {
+							Nav.SubmitAction( 'Update' );
+							
+						} else {
+							UI.Warning( 'File Upload - Confirmation', UI.GetControl( 'HID_confirmWarning' ).GetValue() );
+						}
+					};
+					
+					var confirmDialog = new D2L.Dialog.Confirm( 
+						'confirmDialog',
+						HandleConfirm,
+						'File Upload - Confirmation',
+						UI.GetControl( 'HID_confirmMessage' ).GetValue()
+					);
+					confirmDialog.SetIsResizable( true );
+					confirmDialog.SetWidth('90%');
+					confirmDialog.Open();
+				} else if( hasSingleFileConfirm ) {
+					var HandleConfirm = function( response ) {
+						if( response.GetType() == D2L.Dialog.ResponseType.Positive ) {
+							Nav.SubmitAction( 'Update' );
+						}
+					};
+					UI.Confirm( HandleConfirm, 'This submission folder only allows one submission, are you sure you wish to submit?', 'Once a submission is made, no further submissions can be made to this folder.' );
+				} else {
+					Nav.SubmitAction( 'Update' );
+				}
+			}
+
+			function GetFileCount() {
+				var fs = UI.GetControl( 'FS_sFiles' );
+				var fu = UI.GetControl( 'FU_sFiles' );
+				var mfi = UI.GetControl( 'MFI_sFiles' );
+				var sfi = UI.GetControl( 'SFI_sFiles' );
+			
+				var fileCount = 0;
+				if (fs != null) {
+					fileCount = fs.GetCount();
+				} else if (fu != null) {
+					fileCount = fu.GetCount();
+				} else if (mfi != null) {
+					let id = D2L.LP.Web.UI.Html.AbsoluteHtmlId.Create( "MFI_sFiles" );
+					fileCount = GetFIFileCount( id );
+				} else if (sfi != null) {
+					let id = D2L.LP.Web.UI.Html.AbsoluteHtmlId.Create( "SFI_sFiles" );
+					fileCount = GetFIFileCount( id );
+				}
+				
+				return fileCount;
+			}
+			
+			function GetFIFileCount( id ) {
+				var node = D2L.LP.Web.UI.Html.Dom.GetElementById( id.GetValue() );
+				return D2L.LP.Web.UI.Desktop.Controls.FileInput.GetFileCount( node );
+			}
+
+			function UpdateFileNum() {
+				var fileCount = GetFileCount();
+				
+				var hasStartedSubmission = UI.GetControl( 'HID_hasStartedSubmission' ).GetValue();
+				if ( hasStartedSubmission === "false" ) {
+					var callBack = function(rpcResponse) { };
+					if (fileCount > 0 ) {
+						var rpc = D2L.Rpc.Create('RaiseDropboxSubmissionStartEvent', callBack, '/d2l/lms/dropbox/user/folder_submit_files.d2l');
+						rpc.Call( UI.GetControl( 'HID_dropboxId' ).GetValue() );
+						UI.GetControl( 'HID_hasStartedSubmission' ).SetValue( "true" );
+					}
+				}
+				
+				var fileLabel = UI.GetControl( 'LBL_fileNum' );
+				fileLabel.SetText( new D2L.Language.Term( 'Dropbox.user\\folder_submit_files.lblFileNum', fileCount ) );
+				
+				if("False" === "True"){
+					UpdatePreviewable();
+				}
+			}
+			
+			function ShowWarningOnUnsavedSubmission() {
+				
+				
+				var safeUnload = false;
+				var oldShowSaveFn = FormManager.ShowSaveConfirmation.bind(FormManager);
+				FormManager.ShowSaveConfirmation = function (ni) {
+
+					if (isTextFileSubmission) {
+						let isEmptyText = UI.GetControl('REDT_textSubmission').IsEmpty();
+						var fileCount = GetFileCount();
+						if (fileCount !== 0 || !isEmptyText) {
+							safeUnload = oldShowSaveFn(ni);
+							return safeUnload;
+						}
+					}
+					
+					var isFileSubmission = "False" === "True";
+					if (isFileSubmission) {
+						var fileCount = GetFileCount();
+						if (fileCount === 0) {
+							
+							return true;
+						}
+					}
+					safeUnload = oldShowSaveFn(ni);
+					return safeUnload;
+				};
+
+				window.addEventListener( 'beforeunload', function (e) {
+					if (safeUnload) {
+						return;
+					}
+
+					if (FormManager.HasChanged()) {
+						e.preventDefault();
+						e.returnValue = 'You have not uploaded files to the submission folder yet.';
+					}
+				});
+			}
+
+			function OnLoad() {
+				ShowWarningOnUnsavedSubmission();
+				var d = FormManager.GetSaveConfirmationDialog();
+				var isTextSubmission = "True" === "True";								
+				var titleLangTerm = isTextSubmission ? 'lblCancelSubmission' : 'jsSaveConfirmationTitle';
+				var primaryMsgLangTerm = isTextSubmission ? 'lblSubmissionNotCompleted' : 'jsSaveConfirmationPrimaryMessage';
+				var secondaryMsgLangTerm = isTextSubmission ? 'lblSubmitAssignment' : 'jsSaveConfirmationSecondaryMessage';
+				
+				d.SetTitle( new D2L.Language.Term('Dropbox.user\\folder_submit_files.' + titleLangTerm) );
+				d.SetPrimaryMessage( new D2L.Language.Term('Dropbox.user\\folder_submit_files.' + primaryMsgLangTerm) );
+				d.SetSecondaryMessage( new D2L.Language.Term('Dropbox.user\\folder_submit_files.' + secondaryMsgLangTerm) );
+				d.GetSaveButton().SetText( new D2L.Language.Term('Dropbox.user\\folder_submit_files.jsSaveConfirmationSaveBtn') );
+				d.GetDontSaveButton().SetText( new D2L.Language.Term('Dropbox.user\\folder_submit_files.jsSaveConfirmationDontSaveBtn') );
+				d.GetCancelButton().SetText( new D2L.Language.Term('Dropbox.user\\folder_submit_files.jsSaveConfirmationCancelBtn') );
+				
+				var fs = UI.GetControl( 'FS_sFiles' );
+				var fu = UI.GetControl( 'FU_sFiles' );
+				var mfi = UI.GetControl( 'MFI_sFiles' );
+				var sfi = UI.GetControl( 'SFI_sFiles' );
+				
+				if ( fs != null ) { 
+					fs.OnAddRemove.RegisterMethod( UpdateFileNum );
+					UpdateFileNum();
+				} 
+				
+				if ( fu != null ) {
+					fu.OnAddRemove.RegisterMethod( UpdateFileNum );
+					UpdateFileNum();
+				}
+				
+				if ( mfi != null ) {
+					let id = D2L.LP.Web.UI.Html.AbsoluteHtmlId.Create( "MFI_sFiles" );
+					D2L.LP.Web.UI.Desktop.Controls.FileInput.RegisterOnAddRemove( id, UpdateFileNum );
+					UpdateFileNum();
+				} else if ( sfi != null ) {
+					let id = D2L.LP.Web.UI.Html.AbsoluteHtmlId.Create( "SFI_sFiles" );
+					D2L.LP.Web.UI.Desktop.Controls.FileInput.RegisterOnAddRemove( id, UpdateFileNum );
+					UpdateFileNum();
+				}
+
+				AddLtiClose();
+				
+			}
+			
+			function DoOverwrite() {
+
+					var HandleConfirm = function( response ) {
+						if( response.GetType() == D2L.Dialog.ResponseType.Positive ) {
+							DoUpload();
+						}
+					};
+					
+					UI.Confirm( HandleConfirm, 'Are you sure you want to overwrite your previous submissions? ', 'You have already submitted to this folder.  By submitting again, you will overwrite your previous submissions.');
+			}
+			
+			function AddLtiClose(){
+				const eventName = 'lti.close';
+				window.addEventListener('message',
+					function(e) {
+						console.log('Received message from LTI tool', e);
+						if (e.data?.subject === eventName && e?.source?.window?.opener === this){								
+							window.focus();								
+							e.source.window.close();							
+						}
+					});
+			}
+			
+			function LtiEulaNavigation(location){
+				const ltiEulaWindow = window.open(location, "_blank");
+				ltiEulaWindow?.focus();
+			}
+			
+			function ShowLtiEULADialog(){
+				var ShowEulaCallback = function(response) {
+					if (response.GetResponseType() == D2L.Rpc.ResponseType.Success) {
+						var showDialog = response.GetResult();
+						if(!showDialog){
+							DoUpload();
+						} else {
+							const HandleConfirm = function( response ) {
+							if(response.GetType() == D2L.Dialog.ResponseType.Positive ) {
+								DoUpload();
+							}
+							response.GetDialog().Close();
+						};
+						const confirmDialog = new D2L.Dialog( 'confirmDialog', HandleConfirm );
+						confirmDialog.SetSize('580', 'auto');
+						confirmDialog.SetTitle('External Tool Agreement' );
+						confirmDialog.SetSrc('/d2l/lms/dropbox/user/folder_submit_files_lti_eula.d2l');
+						confirmDialog.SetSrcParam('dropboxId', UI.GetControl( 'HID_dropboxId' ).GetValue() );
+						confirmDialog.AddCustomButton('Submit', D2L.Dialog.ButtonPosition.Left, D2L.Dialog.ResponseType.Positive, undefined, undefined, true);
+						confirmDialog.AddButton( D2L.Dialog.ButtonType.Cancel );
+						confirmDialog.Open();
+						}
+					}
+				};
+				var rpc = D2L.Rpc.Create('CheckEulaDialogCount', ShowEulaCallback, '/d2l/lms/dropbox/user/folder_submit_files.d2l');
+				rpc.Call( UI.GetControl( 'HID_dropboxId' ).GetValue() );
+			}
+		</script>
+</head>
+	<body id="d2l_body" onunload="d2l_Onunload();" onload="d2l_Onload();" class="vui-typography d2l-typography daylight d2l-body-unresolved">
+		<header><nav class="d2l-navigation-s d2l-branding-navigation-dark-foreground-color d2l-navigation-s-linkarea-no-color"><d2l-labs-navigation has-skip-nav><d2l-labs-navigation-main-header><div class="d2l-labs-navigation-header-left" slot="left"><div class="d2l-navigation-s-header-open-button-wrapper"><d2l-labs-navigation-button-icon icon="tier3:menu-hamburger" text="Menu" text-hidden tooltip-offset="0"></d2l-labs-navigation-button-icon></div><div class="d2l-navigation-s-header-logo-area"><d2l-labs-navigation-link-icon class="d2l-navigation-s-home-icon" text="My Home" href="/d2l/lp/ouHome/defaultHome.d2l" text-hidden icon="tier1:home" tooltip-offset="0"></d2l-labs-navigation-link-icon><d2l-labs-navigation-separator class="d2l-navigation-s-logo-divider"></d2l-labs-navigation-separator><d2l-labs-navigation-link-image class="d2l-navigation-s-logo" src="/d2l/lp/navbars/6725/theme/viewimage/23499161/view?v=20.26.4.24198" text="" slim tooltip-offset="0"></d2l-labs-navigation-link-image><d2l-labs-navigation-separator class="d2l-navigation-s-title-divider"></d2l-labs-navigation-separator><div class="d2l-navigation-s-title-container"><a class="d2l-navigation-s-link" href="/d2l/home/1705569" title="CSC/DATA/INFO/ISTA/LING 4/539 Statistical NLP (Spr 26) in person">CSC/DATA/INFO/ISTA/LING 4/539 Statistical NLP (Spr 26) in person</a></div></div></div><div class="d2l-labs-navigation-header-right" slot="right"><div class="d2l-navigation-s-course-menu"><d2l-labs-navigation-dropdown-button-icon icon="tier3:classes" text="Select a course..." no-auto-open tooltip-offset="0" data-prl="/d2l/lp/courseSelector/1705569/InitPartial" data-prid="d2l_1_2_279"><d2l-dropdown-content max-width="800" min-width="450" no-padding vertical-offset="0"><div id="d2l_1_2_279" class="d2l-placeholder d2l-placeholder-live">
+		</div>
+		</d2l-dropdown-content></d2l-labs-navigation-dropdown-button-icon></div><d2l-labs-navigation-separator class="d2l-navigation-s-course-menu-divider"></d2l-labs-navigation-separator><div class="d2l-navigation-s-notifications"><div class="d2l-navigation-s-notifications-wrapper"><div class="d2l-navigation-s-notification" data-category="messages" data-aria-message="You have new Messages"><d2l-labs-navigation-dropdown-button-icon icon="tier3:email" text="Message alerts" no-auto-open tooltip-offset="0" data-prl="/d2l/NavigationArea/1705569/ActivityFeed/GetAlertsDaylight?Category=2" data-prid="d2l_1_3_943"><d2l-dropdown-content max-width="500" no-padding vertical-offset="0"><div id="d2l_1_3_943" class="d2l-placeholder d2l-placeholder-live">
+		</div>
+		</d2l-dropdown-content></d2l-labs-navigation-dropdown-button-icon></div><div class="d2l-navigation-s-notification" data-category="alerts" data-aria-message="You have new Subscriptions"><d2l-labs-navigation-dropdown-button-icon icon="tier3:discussions" text="Subscription alerts" no-auto-open tooltip-offset="0" data-prl="/d2l/NavigationArea/1705569/ActivityFeed/GetAlertsDaylight?Category=0" data-prid="d2l_1_4_636"><d2l-dropdown-content no-padding vertical-offset="0"><div id="d2l_1_4_636" class="d2l-placeholder d2l-placeholder-live">
+		</div>
+		</d2l-dropdown-content></d2l-labs-navigation-dropdown-button-icon></div><div class="d2l-navigation-s-notification" data-category="grades" data-aria-message="You have new Updates"><d2l-labs-navigation-dropdown-button-icon icon="tier3:notification-bell" text="Update alerts" no-auto-open tooltip-offset="0" data-prl="/d2l/NavigationArea/1705569/ActivityFeed/GetAlertsDaylight?Category=1" data-prid="d2l_1_5_889"><d2l-dropdown-content no-padding vertical-offset="0"><div id="d2l_1_5_889" class="d2l-placeholder d2l-placeholder-live">
+		</div>
+		</d2l-dropdown-content></d2l-labs-navigation-dropdown-button-icon></div></div><div class="d2l-navigation-s-notifications-div"></div></div><d2l-labs-navigation-separator class="d2l-navigation-s-notifications-divider"></d2l-labs-navigation-separator><div class="d2l-navigation-s-personal-menu"><d2l-labs-navigation-dropdown-button-custom opener-label="Nathan Herling, avatar"><span class="d2l-navigation-s-personal-menu-wrapper" slot="opener"><d2l-profile-image-base class="d2l-token-receiver" data-token-receiver-scope="core:*:*" href="/d2l/api/lp/1.7/profile/nrjcYUE4nN/image?v=20.26.4.24198" first-name="Nathan" last-name="Herling" color-id="129043" size="medium" aria-hidden="true"></d2l-profile-image-base><span class="d2l-navigation-s-personal-menu-text">Nathan Herling</span></span><d2l-dropdown-content min-width="300" no-padding vertical-offset="0"><ul class="d2l-personal-tools-list"><li><div class="d2l-personal-tools-category-item d2l-personal-tools-category-item-first"><span style="white-space:nowrap;"><a class="d2l-link" aria-label="" href="/d2l/lp/profile/profile_edit.d2l?ou=1705569" onclick="D2L.O(&quot;__gctl_23&quot;,0)();">Profile</a>
+		</span></div></li><li class="d2l-personal-tools-category-item"><span style="white-space:nowrap;"><a class="d2l-link" aria-label="" href="/d2l/Notifications/Settings?ou=1705569" onclick="D2L.O(&quot;__gctl_23&quot;,1)();">Notifications</a>
+		</span></li><li class="d2l-personal-tools-category-item d2l-personal-tools-category-item-last"><span style="white-space:nowrap;"><a class="d2l-link" aria-label="" href="/d2l/lp/preferences/preferences_main/preferences_main.d2l?ou=1705569" onclick="D2L.O(&quot;__gctl_23&quot;,2)();">Account Settings</a>
+		</span></li><li class="d2l-personal-tools-separated-item"><div class="d2l-personal-tools-category-item d2l-personal-tools-category-item-first d2l-personal-tools-category-item-last"><span style="white-space:nowrap;"><a class="d2l-link" aria-label="" href="/d2l/le/userprogress/129043/1705569/Summary?searchString=&amp;sortField=SortLastName&amp;sortDirection=0">Progress</a>
+		</span></div></li><li class="d2l-personal-tools-separated-item"><span style="white-space:nowrap;"><a class="d2l-link d2l_1_6_628" aria-label="" id="LocaleLinkId" href="javascript:void(0);" onclick="D2L.O(&quot;__gctl_23&quot;,3)();return false;">US English</a>
+		</span></li><li class="d2l-personal-tools-separated-item"><span style="white-space:nowrap;"><a class="d2l-link d2l_1_6_628" aria-label="" href="javascript:void(0);" onclick="D2L.O(&quot;__gctl_23&quot;,4)();return false;">Log Out</a>
+		</span></li></ul></d2l-dropdown-content></d2l-labs-navigation-dropdown-button-custom></div><div class="d2l-navigation-s-admin-menu"><div class="d2l-navigation-s-admin-menu-spacer"></div><d2l-labs-navigation-dropdown-button-icon icon="tier3:gear" text="Admin Tools" no-auto-open tooltip-offset="0" data-prl="/d2l/lp/admintools/1705569/dropdownpartial" data-prid="d2l_1_7_22"><d2l-dropdown-content max-width="960" min-width="200" no-padding vertical-offset="0"><div id="d2l_1_7_22" class="d2l-placeholder d2l-placeholder-live">
+		</div>
+		</d2l-dropdown-content></d2l-labs-navigation-dropdown-button-icon></div></div></d2l-labs-navigation-main-header><d2l-labs-navigation-main-footer class="d2l-branding-navigation-background-color d2l-visible-on-ancestor-target"><div slot="main"><div class="d2l-navigation-s-main-wrapper" data-loading="1" data-unmeasured="1" role="list"><div class="d2l-navigation-s-item" role="listitem"><a href="/d2l/home/1705569" class="d2l-navigation-s-link">Course Home</a></div>
+		<div class="d2l-navigation-s-item" role="listitem"><a href="/d2l/le/content/1705569/Home" class="d2l-navigation-s-link">Content</a></div>
+		<div class="d2l-navigation-s-item" role="listitem"><a href="/d2l/lms/dropbox/dropbox.d2l?ou=1705569" class="d2l-navigation-s-link">Assignments</a></div>
+		<div class="d2l-navigation-s-item" role="listitem"><a href="https://forum.hlt.arizona.edu/#narrow/channel/74-ling-539-inperson-sp2026" data-popup-menubar="1" data-popup-toolbar="1" rel="noopener" class="d2l-navigation-s-link d2l-navigation-s-link-popup">Forum</a></div>
+		<div class="d2l-navigation-s-item" role="listitem"><a href="/d2l/lms/grades/index.d2l?ou=1705569" class="d2l-navigation-s-link">Grades</a></div>
+		<div class="d2l-navigation-s-item" role="listitem"><a href="/d2l/lms/classlist/classlist.d2l?ou=1705569" class="d2l-navigation-s-link">Classlist</a></div>
+		<div class="d2l-navigation-s-item" role="listitem"><d2l-dropdown><button class="d2l-navigation-s-group d2l-dropdown-opener"><span class="d2l-navigation-s-group-wrapper"><span class="d2l-navigation-s-group-text">UA Tools</span><d2l-icon icon="tier1:chevron-down"></d2l-icon></span></button><d2l-dropdown-menu><d2l-menu label="UA Tools" class="d2l-menu-mvc">
+			<d2l-menu-item text="Clickers" class="d2l-navigation-s-menu-item-root" id="d2l_1_8_71"></d2l-menu-item>
+			<d2l-menu-item text="Panopto Video" class="d2l-navigation-s-menu-item-root" id="d2l_1_9_236"></d2l-menu-item>
+			<d2l-menu-item text="VoiceThread" class="d2l-navigation-s-menu-item-root" id="d2l_1_10_754"></d2l-menu-item>
+			<d2l-menu-item-link text="Zoom" href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=1705569&amp;type=lti&amp;rcode=Arizona-4207243&amp;srcou=6725&amp;launchFramed=1&amp;framedName=Zoom" class="d2l-navigation-s-menu-item-root"></d2l-menu-item-link>
+			<d2l-menu-item-link text="Zoom For Students" href="/d2l/lp/navbars/1705569/customlinks/external/254079" class="d2l-navigation-s-menu-item-root"></d2l-menu-item-link>
+			<d2l-menu-item text="D2L Help Pages" class="d2l-navigation-s-menu-item-root" id="d2l_1_11_587"></d2l-menu-item>
+			<d2l-menu-item text="UA Email" class="d2l-navigation-s-menu-item-root" id="d2l_1_12_354"></d2l-menu-item>
+			<d2l-menu-item text="VCAT" class="d2l-navigation-s-menu-item-root" id="d2l_1_13_734"></d2l-menu-item>
+		</d2l-menu>
+		</d2l-dropdown-menu></d2l-dropdown>
+		</div>
+		<div class="d2l-navigation-s-item" role="listitem"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=1705569&amp;type=lti&amp;rcode=Arizona-11967147&amp;srcou=6725&amp;launchFramed=1&amp;framedName=Library+Guide" class="d2l-navigation-s-link">Library Guide</a></div>
+		<div class="d2l-navigation-s-item d2l-navigation-s-more" role="listitem"><d2l-dropdown><button class="d2l-navigation-s-group d2l-dropdown-opener"><span class="d2l-navigation-s-group-wrapper"><span class="d2l-navigation-s-group-text">More</span><d2l-icon icon="tier1:chevron-down"></d2l-icon></span></button><d2l-dropdown-menu><d2l-menu label="More" class="d2l-menu-mvc">
+			<d2l-menu-item-link text="Course Home" href="/d2l/home/1705569" class="d2l-navigation-s-menu-item-root"></d2l-menu-item-link>
+			<d2l-menu-item-link text="Content" href="/d2l/le/content/1705569/Home" class="d2l-navigation-s-menu-item-root"></d2l-menu-item-link>
+			<d2l-menu-item-link text="Assignments" href="/d2l/lms/dropbox/dropbox.d2l?ou=1705569" class="d2l-navigation-s-menu-item-root"></d2l-menu-item-link>
+			<d2l-menu-item text="Forum" class="d2l-navigation-s-menu-item-root" id="d2l_1_14_868"></d2l-menu-item>
+			<d2l-menu-item-link text="Grades" href="/d2l/lms/grades/index.d2l?ou=1705569" class="d2l-navigation-s-menu-item-root"></d2l-menu-item-link>
+			<d2l-menu-item-link text="Classlist" href="/d2l/lms/classlist/classlist.d2l?ou=1705569" class="d2l-navigation-s-menu-item-root"></d2l-menu-item-link>
+			<d2l-menu-item text="UA Tools" class="d2l-navigation-s-menu-item-root">
+				<d2l-menu class="d2l-menu-mvc d2l-navigation-s-menu-item-root">
+					<d2l-menu-item text="Clickers" id="d2l_1_15_325"></d2l-menu-item>
+					<d2l-menu-item text="Panopto Video" id="d2l_1_16_881"></d2l-menu-item>
+					<d2l-menu-item text="VoiceThread" id="d2l_1_17_525"></d2l-menu-item>
+					<d2l-menu-item-link text="Zoom" href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=1705569&amp;type=lti&amp;rcode=Arizona-4207243&amp;srcou=6725&amp;launchFramed=1&amp;framedName=Zoom"></d2l-menu-item-link>
+					<d2l-menu-item-link text="Zoom For Students" href="/d2l/lp/navbars/1705569/customlinks/external/254079"></d2l-menu-item-link>
+					<d2l-menu-item text="D2L Help Pages" id="d2l_1_18_650"></d2l-menu-item>
+					<d2l-menu-item text="UA Email" id="d2l_1_19_280"></d2l-menu-item>
+					<d2l-menu-item text="VCAT" id="d2l_1_20_314"></d2l-menu-item>
+				</d2l-menu>
+			</d2l-menu-item>
+			<d2l-menu-item-link text="Library Guide" href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=1705569&amp;type=lti&amp;rcode=Arizona-11967147&amp;srcou=6725&amp;launchFramed=1&amp;framedName=Library+Guide" class="d2l-navigation-s-menu-item-root"></d2l-menu-item-link>
+		</d2l-menu>
+		</d2l-dropdown-menu></d2l-dropdown>
+		</div>
+		</div></div></d2l-labs-navigation-main-footer><div class="d2l-navigation-s-mobile-menu" data-state="closed" data-cprl="/d2l/lp/courseSelector/1705569/InitPartial"><div class="d2l-navigation-s-mobile-menu-mask"><div class="d2l-navigation-s-mobile-menu-focus-trap-start d2l-offscreen" tabindex="0">Menu Start</div><p class="d2l-navigation-s-mobile-menu-first d2l-offscreen" tabindex="-1">Menu Start</p><div class="d2l-navigation-s-mobile-menu-mask-close"><d2l-button-icon icon="tier1:close-large-thick" text="close"></d2l-button-icon>
+		</div></div><div class="d2l-navigation-s-mobile-menu-content"><d2l-labs-navigation-band></d2l-labs-navigation-band><div class="d2l-navigation-s-mobile-menu-header"><div class="d2l-navigation-s-mobile-menu-branded-header"><div class="d2l-navigation-s-header-logo-area"><d2l-labs-navigation-link-icon class="d2l-navigation-s-home-icon" text="My Home" href="/d2l/lp/ouHome/defaultHome.d2l" text-hidden icon="tier1:home" tooltip-offset="0"></d2l-labs-navigation-link-icon><d2l-labs-navigation-separator class="d2l-navigation-s-logo-divider"></d2l-labs-navigation-separator><d2l-labs-navigation-link-image class="d2l-navigation-s-logo" src="/d2l/lp/navbars/6725/theme/viewimage/23499161/view?v=20.26.4.24198" text="" slim tooltip-offset="0"></d2l-labs-navigation-link-image><d2l-labs-navigation-separator class="d2l-navigation-s-title-divider"></d2l-labs-navigation-separator><div class="d2l-navigation-s-title-container"><a class="d2l-navigation-s-link" href="/d2l/home/1705569" title="CSC/DATA/INFO/ISTA/LING 4/539 Statistical NLP (Spr 26) in person">CSC/DATA/INFO/ISTA/LING 4/539 Statistical NLP (Spr 26) in person</a></div></div><div class="d2l-navigation-s-gutter"></div><div class="d2l-navigation-s-mobile-menu-course-selector"><d2l-labs-navigation-button-icon icon="tier3:classes" text="Select a course..." text-hidden tooltip-offset="0"></d2l-labs-navigation-button-icon></div></div><div class="d2l-navigation-s-mobile-menu-header-course-menu"><d2l-labs-navigation-button-icon icon="tier1:chevron-left" text="CSC/DATA/INFO/ISTA/LING 4/539 Statistical NLP (Spr 26) in person" text-hidden tooltip-offset="0"></d2l-labs-navigation-button-icon><div class="d2l-navigation-s-title-container"><span class="d2l-navigation-s-title">CSC/DATA/INFO/ISTA/LING 4/539 Statistical NLP (Spr 26) in person</span></div></div></div><div class="d2l-navigation-s-title-container d2l-navigation-s-mobile-menu-title-bp d2l-branding-navigation-background-color"><a class="d2l-navigation-s-link" href="/d2l/home/1705569" title="CSC/DATA/INFO/ISTA/LING 4/539 Statistical NLP (Spr 26) in person">CSC/DATA/INFO/ISTA/LING 4/539 Statistical NLP (Spr 26) in person</a></div><div class="d2l-navigation-s-mobile-menu-course-menu"></div><div class="d2l-navigation-s-mobile-menu-nav"><d2l-menu label="Menu" class="d2l-menu-mvc">
+			<d2l-menu-item-link text="Course Home" href="/d2l/home/1705569"></d2l-menu-item-link>
+			<d2l-menu-item-link text="Content" href="/d2l/le/content/1705569/Home"></d2l-menu-item-link>
+			<d2l-menu-item-link text="Assignments" href="/d2l/lms/dropbox/dropbox.d2l?ou=1705569"></d2l-menu-item-link>
+			<d2l-menu-item text="Forum" id="d2l_1_21_181"></d2l-menu-item>
+			<d2l-menu-item-link text="Grades" href="/d2l/lms/grades/index.d2l?ou=1705569"></d2l-menu-item-link>
+			<d2l-menu-item-link text="Classlist" href="/d2l/lms/classlist/classlist.d2l?ou=1705569"></d2l-menu-item-link>
+			<d2l-menu-item text="UA Tools">
+				<d2l-menu class="d2l-menu-mvc">
+					<d2l-menu-item text="Clickers" id="d2l_1_22_534"></d2l-menu-item>
+					<d2l-menu-item text="Panopto Video" id="d2l_1_23_86"></d2l-menu-item>
+					<d2l-menu-item text="VoiceThread" id="d2l_1_24_383"></d2l-menu-item>
+					<d2l-menu-item-link text="Zoom" href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=1705569&amp;type=lti&amp;rcode=Arizona-4207243&amp;srcou=6725&amp;launchFramed=1&amp;framedName=Zoom"></d2l-menu-item-link>
+					<d2l-menu-item-link text="Zoom For Students" href="/d2l/lp/navbars/1705569/customlinks/external/254079"></d2l-menu-item-link>
+					<d2l-menu-item text="D2L Help Pages" id="d2l_1_25_33"></d2l-menu-item>
+					<d2l-menu-item text="UA Email" id="d2l_1_26_324"></d2l-menu-item>
+					<d2l-menu-item text="VCAT" id="d2l_1_27_767"></d2l-menu-item>
+				</d2l-menu>
+			</d2l-menu-item>
+			<d2l-menu-item-link text="Library Guide" href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=1705569&amp;type=lti&amp;rcode=Arizona-11967147&amp;srcou=6725&amp;launchFramed=1&amp;framedName=Library+Guide"></d2l-menu-item-link>
+			<d2l-menu-item-separator></d2l-menu-item-separator>
+			<d2l-menu-item text="Admin Tools">
+				<d2l-menu class="d2l-menu-mvc">
+					<d2l-menu-item text="Organization Related">
+						<d2l-menu class="d2l-menu-mvc">
+							<d2l-menu-item-link text="Audio/Video Note Editor" href="/d2l/wcs/mp/captions/list"></d2l-menu-item-link>
+							<d2l-menu-item-link text="Media Library" href="/d2l/wcs/media-library/?ou=1705569"></d2l-menu-item-link>
+						</d2l-menu>
+					</d2l-menu-item>
+				</d2l-menu>
+			</d2l-menu-item>
+		</d2l-menu>
+		</div></div><div class="d2l-navigation-s-mobile-menu-focus-trap-end d2l-offscreen" tabindex="0">Menu End</div></div></d2l-labs-navigation></nav></header><div class="d2l-page-message-container"><div class="d2l-page-message d2l-hidden d2l_1_28_930" id="d2l_sessionExpiryWarning"><div style="display:none;" id="d2l_sessionExpiryAlert" role="alert"><div class="d2l-container-icon d2l_1_29_736 d2l_1_30_572">
+			<div class="d2l-container-icon-inner d2l_1_31_743 d2l_1_32_224 d2l_1_33_184 d2l_1_34_931">
+				<h2 class="d2l-heading vui-heading-2">Are You Still There?</h2>
+				<div class="d2l-textblock">Your session expires after 180 minutes of inactivity, which protects your information in case you&#39;ve left your device without logging out.<br/>
+<br/>
+<strong>Hit a key or click anywhere to stay logged in.</strong></div>
+			</div>
+		</div>
+		</div><div style="display:none;" id="d2l_sessionExpiryCheck" role="alert"><div class="d2l-container-icon d2l_1_29_736 d2l_1_30_572">
+			<div class="d2l-container-icon-inner d2l_1_35_555 d2l_1_32_224 d2l_1_33_184 d2l_1_34_931">
+				<div class="d2l_1_36_244">
+					<h2 class="d2l-heading vui-heading-2 d2l-heading-none">Oh, There You Are!</h2>
+				</div>
+			</div>
+		</div>
+		</div></div>
+		</div>
+		<div id="d_content" class="d2l-page-main d2l-max-width d2l-min-width">
+		<div id="d_content_inner" class="d2l-page-main-padding">
+		<div id="d_page_header" class="d2l-page-header"><div class="d2l-tool-actions d2l-left"><d2l-breadcrumbs class="d2l_1_37_156">
+			<d2l-breadcrumb text="Assignments" href="/d2l/lms/dropbox/user/folders_list.d2l?ou=1705569"></d2l-breadcrumb>
+			<d2l-breadcrumb-current-page text="Term project"></d2l-breadcrumb-current-page>
+		</d2l-breadcrumbs>
+		<div class="d2l-heading"><h1 id="d_page_title" class="d2l-heading-title"><span class="vui-heading-1">Term project</span></h1>
+		</div></div><span class="d2l-clear"></span></div><div id="d_content_r_c1">
+				<div id="d_content_r_c2">
+					<div id="d_content_r">
+						<div id="d_content_r_p">
+							<form method="post" action="folder_submit_files.d2l?db=2409408&amp;grpid=0&amp;isprv=0&amp;bp=0&amp;ou=1705569" id="d2l_form" enctype="multipart/form-data" onreset="return false;" onsubmit="return false;" >
+								<div>
+									<input type="hidden" name="d2l_action" value="" />
+									<input type="hidden" name="d2l_actionparam" value="" />
+									<input type="hidden" name="d2l_hitCode" value="" />
+									<input type="hidden" name="d2l_rf" value="" />
+									<input type="hidden" name="d2l_controlMapPrev" value="" />
+<input type="hidden" name="confMessage" id="z_c" /><input type="hidden" name="confWarning" id="z_d" /><input type="hidden" name="dropboxId" value="2409408" id="z_e" /><input type="hidden" name="hasStartedSubmission" value="false" id="z_f" /><div class="dco d2l-dropbox-submissiontext"><div class="dco_c"><table class="d_FG" role="presentation"><tr id="z_g"><td class="d_fgh" colspan="2" align="left"><div style="padding: 3px 0px 2px 0px;"><button type="button" class="d2l-hpg-opener" aria-expanded="true" onclick="UI.GC('z_g').Toggle();" data-opened-text="Hide Assignment Information" data-closed-text="Show Assignment Information"><d2l-icon icon="tier1:arrow-collapse"></d2l-icon><span>Hide Assignment Information</span></button><div style="padding: 0.2em 0.2em 0.2em 24px;display: none;"><span class="di_s di_s_icon" ><d2l-icon icon="tier1:help" role="img" class="di_i" alt="" title="" style="width:18px;height:18px;"></d2l-icon></span></div></div></td></tr><tr><td style="width:15%;text-align:left;" class="fl_n fl_top"><label id="ctl_6" class="d2l-label"><span>Instructions</span></label></td><td></td></tr><tr id="z_h"><td class="fct_w" colspan="2"><div id="" style="display: inline;"><div class="d2l-htmlblock-untrusted d2l-htmlblock-inline" id="ctl_7"><d2l-html-block html="&lt;h2>&lt;strong>Term project: Participate in the class Kaggle competition and document your approach&lt;br/>&lt;/strong>&lt;/h2>
+&lt;p>This is an open-ended project that will accomplish two goals:&lt;/p>
+&lt;ol>
+&lt;li>You will be able to apply the tools and concepts that we&amp;#39;ve studied in class to a realistic classification task.&lt;/li>
+&lt;li>You will get practice in communicating about NLP tools by describing the approach you used and the tool(s) you built.&lt;/li>
+&lt;/ol>
+&lt;p>If you are enrolled in this course at the graduate level (ie, you are enrolled in LING 539, CSC 539, or INFO 539, even if you are an undergraduate taking this course for advanced credit), you must complete this assignment as part of your course grade.&lt;/p>
+&lt;p>If you are enrolled in this course at the undergraduate level (ie, you are enrolled in LING 439, CSC 439, or ISTA 439, and not taking the course for honors credit), you are exempt from this assignment.&lt;/p>
+&lt;h3>&lt;strong>&lt;em>The task&lt;/em>&lt;/strong>&lt;/h3>
+&lt;p>This task asks you to build a classification system for a large set of data, &lt;a rel=&quot;noopener&quot; href=&quot;https://uazhlt-ms-program.github.io/ling-539-competition-2026/assignments/class-competition/description&quot; target=&quot;_blank&quot;>as described here&lt;/a>. At least one of your submitted solutions must use one or more of the classification algorithms covered in this course. You should read the description on the blog site and on the &lt;a rel=&quot;noopener&quot; href=&quot;https://www.kaggle.com/competitions/ling-539-competition-2026/&quot; target=&quot;_blank&quot;>Kaggle competition page&lt;/a> for details on the task. &lt;strong>&lt;em>Because this Kaggle competition is private, the competition page will not be visible to you until you have accepted the Kaggle competition, using a link that you will receive after you have accepted a GitHub Classroom assignment.&lt;/em>&lt;/strong>&lt;/p>
+&lt;p>The task is hosted at Kaggle.com as a private competition, and you&amp;#39;ll need to log in to Kaggle to get access to it. If you already have a Kaggle account, you can sign in to your existing account and then open the link to accept the competition; if you don&amp;#39;t yet have a Kaggle account, I recommend that you use Kaggle&amp;#39;s &amp;quot;Sign in with Google&amp;quot; option, and use your UA NetID. You will download the training data and test data from the competition page on Kaggle. You will compute your predictions for the test data, and you will then submit your predictions to Kaggle. Those predictions will be scored, and Kaggle will keep track of the performance of each person&amp;#39;s model via a&amp;#160;&lt;a rel=&quot;noopener&quot; href=&quot;https://www.kaggle.com/competitions/ling-539-competition-2026/leaderboard&quot; target=&quot;_blank&quot;>leaderboard&lt;/a>. You may refine your approach and make multiple submissions to Kaggle.&lt;/p>
+&lt;p>In addition, you will write up a description of your approach to the problem and post it on &lt;a rel=&quot;noopener&quot; href=&quot;https://uazhlt-ms-program.github.io/ling-539-competition-2026/class-competition&quot; target=&quot;_blank&quot;>a blog site set up for this class&lt;/a>. Since this blog site is hosted as a GitHub repository, you will create a post by creating a branch of &lt;a rel=&quot;noopener&quot; href=&quot;https://github.com/uazhlt-ms-program/ling-539-competition-2026&quot; target=&quot;_blank&quot;>this repository&lt;/a>, creating the files for your post on that branch, and then submitting a pull request to the managers of the repository. When the repository managers approve your pull request, then your post will become part of the public website.&lt;/p>
+&lt;h3>&lt;em>How the project will be graded&lt;/em>&lt;/h3>
+&lt;p>There is a rubric attached to this assignment item that specifies the grading criteria. You must submit a solution on Kaggle, but your model&amp;#39;s performance on the leaderboard is only one component of your overall grade. (ie, your model can score in last place on the Kaggle leaderboard and you can still receive full possible points for your project) Other components that determine your overall grade include whether you&amp;#39;ve posted source code for your approach on GitHub, the quality of that code, and the quality and clarity of the explanation of your approach that is posted on the class blog. The final grade for this item will be &amp;quot;A&amp;quot;, &amp;quot;B&amp;quot;, &amp;quot;C&amp;quot;, &amp;quot;D&amp;quot;, or &amp;quot;E&amp;quot;, according to the rubric.&lt;/p>
+&lt;h3>&lt;strong>&lt;em>The components and checklist&lt;/em>&lt;/strong>&lt;/h3>
+&lt;p>(1) You must first accept the following GitHub Classroom assignment, where you will submit your code to me (but this is not where the code will be scored; read on!):&lt;/p>
+&lt;p>&lt;a rel=&quot;noopener&quot; href=&quot;https://classroom.github.com/a/uhZ6joRH&quot; target=&quot;_blank&quot;>https://classroom.github.com/a/uhZ6joRH&lt;/a>&lt;/p>
+&lt;p>(2) You will find the Kaggle competition sign-up link in the GitHub Classroom repository. You will need to join the Kaggle competition, using the link in the GitHub Classroom repository, in order to see the competition page and access the competition data. You must submit your solution for scoring on the Kaggle competition page by the due date for the final term project (see the official due date in D2L).&lt;/p>
+&lt;p>(3) You will describe your approach on a GitHub Site. The public-facing site is here:&lt;/p>
+&lt;p>&lt;a rel=&quot;noopener&quot; href=&quot;https://uazhlt-ms-program.github.io/ling-539-competition-2026/about&quot; target=&quot;_blank&quot;>https://uazhlt-ms-program.github.io/ling-539-competition-2026/about&lt;/a>&lt;/p>
+&lt;p>but this site is built from code hosted in this repository:&lt;/p>
+&lt;p>&lt;a rel=&quot;noopener&quot; href=&quot;https://github.com/uazhlt-ms-program/ling-539-competition-2026&quot; target=&quot;_blank&quot;>https://github.com/uazhlt-ms-program/ling-539-competition-2026&lt;/a>&lt;/p>
+&lt;p>You will submit a blog post describing your approach to this task, you must follow the directions &lt;a rel=&quot;noopener&quot; href=&quot;https://github.com/uazhlt-ms-program/ling-539-competition-2026&quot; target=&quot;_blank&quot;>in the blog repository&lt;/a> to create a pull request. That write-up will be due when the final term assignment is due (see the official due date in D2L), but your GitHub user will be added to the repository for this blog site when you accept the GitHub Classroom assignment for this option. &lt;em>&lt;strong>Since the repository is private, you will not be able to view it until you have been added to it. If you cannot view the blog site repository, please make sure you have accepted the GitHub Classroom assignment in item (1).&lt;/strong>&lt;/em> This is a manual process, so please allow several hours during normal working hours for this change to be made.&lt;/p>
+&lt;p>&lt;em>Checklist of tasks to do&amp;#160;&lt;strong>now&lt;/strong>:&lt;br/>&lt;/em>(1) accept the GitHub Classroom assignment where you will submit your eventual code,&lt;br/>(2) accept the Kaggle invitation link to join the competition, and&lt;br/>(3) make sure you have access to the course blog repository (after completing step 1 and possibly waiting a few hours).&lt;/p>
+&lt;p>&lt;em>Checklist of tasks to complete &lt;strong>by the assignment due date&lt;/strong>:&lt;br/>&lt;/em>(1) Submit at least one attempt on the &lt;a rel=&quot;noopener&quot; href=&quot;https://www.kaggle.com/competitions/ling-539-competition-2026/overview&quot; target=&quot;_blank&quot;>Kaggle competition page&lt;/a>&lt;br/>(2) update your code repository on GitHub.com to the final version of your code, and&lt;br/>(3) submit the write-up of how you approached the problem by &lt;a rel=&quot;noopener&quot; href=&quot;https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request&quot; target=&quot;_blank&quot;>creating a pull request on the blog site repository&lt;/a> (following that general guide, or the specific instructions &lt;a rel=&quot;noopener&quot; href=&quot;https://github.com/uazhlt-ms-program/ling-539-competition-2026&quot; target=&quot;_blank&quot;>here&lt;/a>).&lt;br/>(4) What you&amp;#39;ll submit for this assignment in D2L is just a comment giving me the URL of your blog post, and confirming for me that you&amp;#39;ve completed all these other steps.&lt;/p>
+&lt;p>Please note that for this assignment, you will be submitting several components in different websites:&lt;/p>
+&lt;ul>
+&lt;li>data predictions on the competition page at Kaggle.com&lt;/li>
+&lt;li>final code in GitHub (using the code repository created via GitHub Classroom)&lt;/li>
+&lt;li>a description of your approach on the associated blog site via GitHub&lt;/li>
+&lt;li>text giving me your blog post URL and confirming that all of these things have been completed for this assignment item in D2L&lt;/li>
+&lt;/ul>
+&lt;p>Your final grade for all components of this assignment will be posted in the gradebook in D2L.&lt;/p>" inline></d2l-html-block></div></div></td></tr><tr><td style="width:15%;text-align:left;" class="fl_n fl_top"><span id="ctl_10" class="d2l-label d2l-field-label-empty"></span></td><td></td></tr><tr id="z_i"><td class="fct_w" colspan="2"><div class="dco d2l-dates-text-submission-page"><div class="dco_c"><label>Due on May 6, 2026 11:55 PM</label></div></div><div class="dco d2l-dates-text-submission-page"><div class="dco_c"><label>Available on Apr 1, 2026 10:30 AM. <strong>Hidden before availability starts.</strong></label></div></div></td></tr></table></div></div><script>
+							function ViewAssociatedQuestions( lobId, qgId ) {
+			var lobDialog = new D2L.Dialog( 'myDialog' );
+			lobDialog.SetSize( 500, 715 );
+			lobDialog.SetTitle( 'Questions associated with learning objective' );
+			lobDialog.AddPrimaryButton( D2L.Control.Button.Type.Close );
+			lobDialog.SetSrc ( "/d2l/lms/qc/admin/question_group.d2l?ou=" + 1705569 + "&lobId=" + lobId  + "&qgId=" + qgId );
+			lobDialog.Open();
+		}
+		
+		function ViewAssociatedSubmittedQuestions(lobId, qgId, qcId, userId ) {
+			var lobDialog = new D2L.Dialog( 'myDialog' );
+			lobDialog.SetSize( 500, 715 );
+			lobDialog.SetTitle( 'Questions associated with learning objective' );
+			lobDialog.AddPrimaryButton( D2L.Control.Button.Type.Close );
+			lobDialog.SetSrc ( "/d2l/lms/quizzing/user/question_group.d2l?ou=" + 1705569 
+				+ "&lobId=" + lobId  + "&qgId=" + qgId + "&qcId=" + qcId + "&userId=" + userId );
+			lobDialog.Open();			
+		}
+							</script>
+							<script>
+							
+var PARENT = 1;
+var CHILD = -1;
+
+var COMPETENCY = 1;
+var LEARNINGOBJECTIVE = 2;
+var ACTIVITY = 3;
+
+function Add() {	
+	
+	
+	Nav.SubmitAction( 'Create' );	
+}	
+
+function Close(){
+	
+	window.parent.opener.Nav.Reload();
+	window.parent.close();	
+}
+		
+function NewCompetencyPopup( ou, objectName, objectId, objectType, relation ) {
+
+	var PopupNewCompetency = new d2l_Popup();
+	var relationString;
+	
+	if (relation == PARENT){
+		relationString = "Add New Parent to";
+	} else {
+		relationString = "Add New Child to";
+	}
+			
+	PopupNewCompetency.width = 700;
+	PopupNewCompetency.height = 500;			
+	PopupNewCompetency.title = relationString + " " + objectName;
+	PopupNewCompetency.AddButton("Add", "Save", "Left", true);
+	PopupNewCompetency.AddCancelButton();
+	PopupNewCompetency.bodySource = "/d2l/lms/competencies/competency_new_popup.d2l";
+	PopupNewCompetency.queryString = "ou=" + ou + "&objectId=" + objectId +"&objectType=" + objectType +"&relation=" + relation;
+	
+	PopupNewCompetency.Open();
+
+}
+
+function NewLOBPopup( ou, objectName, objectId, objectType, relation, activityType ) {
+
+	var PopupNewLOB = new d2l_Popup();
+	var relationString;
+	
+	if (relation == PARENT){
+		relationString = "Add New Parent to";
+	} else {
+		relationString = "Add New Child to";
+	}
+	
+	PopupNewLOB.height = 500;
+	PopupNewLOB.width = 715;
+	PopupNewLOB.title =  relationString + " " + objectName;
+	PopupNewLOB.AddButton("Add", "Save", "Left", true);
+	PopupNewLOB.AddCancelButton();
+	PopupNewLOB.bodySource = "/d2l/lms/competencies/objective_new_popup.d2l";
+	PopupNewLOB.queryString = "ou=" + ou + "&objectId=" + objectId +"&objectType=" + objectType +"&isPopup=1&relation=" + relation + "&activityType=" + activityType;
+	
+	PopupNewLOB.Open();
+
+}
+
+function NewActivityPopup( ou, objectName, objectId, enforce ) {
+
+	var PopupActivity = new d2l_Popup();
+	PopupActivity.height = 500;
+	PopupActivity.width = 715;
+	PopupActivity.title = "Add New Child to " + objectName;
+	PopupActivity.AddCloseButton(true);
+	PopupActivity.bodySource = "/d2l/lms/competencies/activity_new_index_popup.d2l";
+	PopupActivity.queryString = "ou=" + ou + "&isPopup=1&objectId=" + objectId + "&enforce=" + enforce;
+	
+	PopupActivity.Open();
+
+}
+
+function ViewObjectPopup( ou, objectId, objectType ) {
+
+	var PopupActivity = new d2l_Popup();
+	PopupActivity.height = 500;
+	PopupActivity.width = 715;
+
+	if( objectType == COMPETENCY ){
+		PopupActivity.title = "Competency Details";
+		PopupActivity.bodySource = "/d2l/lms/competencies/competency_view_popup.d2l";
+		PopupActivity.queryString = "ou=" + ou + "&competencyId=" + objectId ;
+
+	} else if( objectType == LEARNINGOBJECTIVE ) {
+		PopupActivity.title = "Learning Objective Details";
+		PopupActivity.bodySource = "/d2l/lms/competencies/objective_view_popup.d2l";
+		PopupActivity.queryString = "ou=" + ou + "&objectiveId=" + objectId ;
+		
+	} else {
+		PopupActivity.title = "Activity Details";
+		PopupActivity.bodySource = "/d2l/lms/competencies/activity_view_popup.d2l";
+		PopupActivity.queryString = "ou=" + ou + "&activityId=" + objectId ;
+		
+	}
+	PopupActivity.AddCloseButton(true);
+	PopupActivity.Open();
+
+}
+
+function NavigateFromResultsPage(url) {
+
+    if (url.length > 0) {     
+        var navInfo = new D2L.NavInfo();
+        navInfo.SetNavigation(url);        
+        Nav.Go(navInfo);
+    }
+}
+
+function ViewUserResultsPopup( ou, userId, advancedView, userName, isPopup ) {
+	var PopupResults = new d2l_Popup();
+	PopupResults.height = 500;
+	PopupResults.width = 715;
+	PopupResults.title = "View Competency Results for " + userName;
+	PopupResults.bodySource = "/d2l/lms/competencies/competency_results.d2l";
+	PopupResults.queryString = "ou=" + ou + "&uid=" + userId + "&advancedView=" + advancedView + "&popup=" + isPopup;
+	
+	PopupResults.AddCloseButton(true);
+	PopupResults.Open();
+}
+
+function ViewItemsInUsePopup( ou, objectId, objectType, objName, statId, isAdvancedView ) {
+	var PopupItems = new d2l_Popup();
+	PopupItems.height = 300;
+	PopupItems.width = 500;
+	
+	if ( objectType == 1 && statId >= 3 ) {
+		PopupItems.title = objName;
+	} else {
+		PopupItems.title = "View Items In Use By " + objName;
+	}
+	
+	PopupItems.bodySource = "/d2l/lms/competencies/view_items_popup.d2l";
+	PopupItems.queryString = "ou=" + ou + "&objectId=" + objectId + "&objTypeId=" + objectType + "&objName=" + objName + "&statId=" + statId + "&advancedView=" + isAdvancedView;
+	PopupItems.AddCloseButton(true);
+	PopupItems.Open();
+
+}
+
+
+function ObjectLoad( ou, objectType, objectId ) {
+
+	if (objectType == COMPETENCY) {
+
+		var url = "/d2l/lms/competencies/competency_view_popup.d2l";
+		var title = "Competency Details";
+		var objectIdType = "competencyId";
+		ReloadPopup( url, title, ou, objectIdType, objectId );
+
+	} else if( objectType == LEARNINGOBJECTIVE ) {
+
+		var url = "/d2l/lms/competencies/objective_view_popup.d2l";
+		var title = "Learning Objective Details";
+		var objectIdType = "objectiveId";
+		ReloadPopup(url, title, ou, objectIdType, objectId);
+
+	} else {
+		
+		var url = "/d2l/lms/competencies/activity_view_popup.d2l";
+		var title = "Activity Details";
+		var objectIdType = "activityId";
+		ReloadPopup(url, title, ou, objectIdType, objectId);
+	}
+
+}
+
+function ReloadPopup( navigation, title, ou, objectIdType, objectId) {
+	if (parent.popup) {
+		parent.popup.title = title;
+		parent.popup.bodySource = navigation;
+		parent.popup.queryString = "ou=" + ou + "&" + objectIdType + "=" + objectId;
+		parent.popup.Load();
+	} else {
+		var n = new D2L.NavInfo();
+		n.navigation = navigation;
+		n.SetParam('ou', ou);
+		n.SetParam(objectIdType, objectId);
+		Nav.Go(n);
+	}
+}
+
+
+function AddExistingObjectPopup(
+		ou,
+		objectName,
+		objectId,
+		objectType,
+		addobjectType,
+		relation,
+		activityType,
+		addedKeys,
+		showTreeView
+	) {
+	var relationString;
+	
+	if( relation == PARENT ) {
+		relationString = 'Add Existing Parent to';
+	} else {
+		relationString = 'Add Existing Child to';
+	}
+
+	var PopupObject = new d2l_Popup();
+	PopupObject.height = 500;
+	PopupObject.width = 715;
+	PopupObject.title = relationString + ' ' + objectName;
+	PopupObject.AddButton('Add Selected', 'AddSelected', 'Left', true);
+	PopupObject.AddCancelButton();
+	if (showTreeView) {
+		PopupObject.bodySource = '/d2l/lms/competencies/item_addexisting_parentchildren.d2l';
+	} else {
+		PopupObject.bodySource = '/d2l/lms/competencies/item_addexisting_parentchildren_search.d2l';
+	}
+	PopupObject.queryString = 'ou=' + ou + '&isPopup=1&objectId=' + objectId + '&objectType=' + objectType + '&addobjectType=' + addobjectType + '&relation=' + relation + '&csObjname=' + UI.EncodeUrl(objectName) + '&activityType=' + activityType + '&AddedKeys=' + UI.EncodeUrl(addedKeys);
+
+	PopupObject.Open();
+
+}
+
+function ViewParentChildrenPopup( ou, objectId, objectType, relation, advancedView ) {
+
+	var PopupParentChildren = new d2l_Popup();
+	PopupParentChildren.height = 500;
+	PopupParentChildren.width = 615;
+	if( relation == PARENT ) {
+		PopupParentChildren.title = 'View All Parents';
+	} else {
+		PopupParentChildren.title = 'View All Children';
+	}
+	PopupParentChildren.AddCloseButton(true);
+	PopupParentChildren.bodySource = '/d2l/lms/competencies/item_view_parentchildren.d2l';
+	PopupParentChildren.queryString = 'ou=' + ou + '&isPopup=1&objectId=' + objectId + '&objectType=' + objectType + '&relation=' + relation + '&advancedView=' + advancedView;
+	
+	PopupParentChildren.Open();
+
+}
+
+function ViewParentChildrenDialog(ou, objectId, objectType, relation, advancedView) {
+
+    var Callback = function(dlgResponse) {
+
+        if (dlgResponse.GetType() == D2L.Dialog.ResponseType.Positive) {
+
+            var objectType = dlgResponse.GetData('objectType')
+            var objectId = dlgResponse.GetData('objectId')
+            var parentId = dlgResponse.GetData('parentId')
+
+            var n = new D2L.NavInfo();
+
+            switch (objectType) {
+                case (1):
+                    n.navigation = '/d2l/lms/competencies/competency_new.d2l';
+                    n.SetParam('competencyId', objectId);
+                    n.SetParam('relation', relation);
+                    n.SetParam('advancedView', '');
+                    dlgResponse.GetDialog().Close();
+                    Nav.Go(n);
+                    break;
+                case (2):
+                    n.navigation = '/d2l/lms/competencies/objective_new.d2l';
+                    n.SetParam('objectiveId', objectId);
+                    n.SetParam('relation', relation);
+                    n.SetParam('advancedView', '');
+                    dlgResponse.GetDialog().Close();
+                    Nav.Go(n);
+                    break;
+                case (3):
+                    n.navigation = '/d2l/lms/competencies/activity_new.d2l';
+                    n.SetParam('activityId', objectId);
+                    n.SetParam('relation', relation);
+                    n.SetParam('advancedView', '');
+                    n.SetParam('parent', parentId);
+                    n.SetParam('objectiveId', parentId);
+                    dlgResponse.GetDialog().Close();
+                    Nav.Go(n);
+                    break;
+                default:
+                    dlgResponse.GetDialog().Close();
+            }
+            n.SetParam('activityId', objectId);
+        }
+
+
+    };
+
+  
+    var dlgViewParentChildren = new D2L.Dialog('ParentChildren');
+
+    if (relation == PARENT) {
+        dlgViewParentChildren.SetTitle('View All Parents');
+    } else {
+        dlgViewParentChildren.SetTitle('View All Children');
+    }
+    dlgViewParentChildren.AddPrimaryButton(D2L.Control.Button.Type.Close);
+    dlgViewParentChildren.SetSize(615, 500);
+
+    dlgViewParentChildren.SetCallback(Callback);
+
+    var qs = '/d2l/lms/competencies/item_view_parentchildren.d2l?' + 'ou=' + ou + '&isPopup=1&objectId=' + objectId + '&objectType=' + objectType + '&relation=' + relation + '&advancedView=' + advancedView;
+
+    dlgViewParentChildren.SetSrc(qs, 'SrcCallback');
+
+    dlgViewParentChildren.Open();
+
+}
+
+function ViewRubricPopup( ou, rubricId ){
+
+	var PopupViewRubric = new d2l_Popup();
+	
+	PopupViewRubric.width = 880;
+	
+	PopupViewRubric.title = "Rubric Details";
+	PopupViewRubric.AddCloseButton(true);
+	PopupViewRubric.bodySource = "/d2l/tools/rubrics/rubric/rubric_view.d2l";
+	PopupViewRubric.queryString = "ou=" + ou + "&ri=" + rubricId;
+	
+	PopupViewRubric.Open();	
+}	
+
+function ViewCompetencyOUAchievedPopup( ou, objectId, objectType, userId ) {
+	var PopupViewOUAchieved = new d2l_Popup();
+	
+	PopupViewOUAchieved.width = 430;
+	
+	PopupViewOUAchieved.title = "Competency Structure Element Completed";
+	PopupViewOUAchieved.AddCloseButton(true);
+	PopupViewOUAchieved.bodySource = "/d2l/lms/competencies/competency_ou_achieved_popup.d2l";
+	PopupViewOUAchieved.queryString = "ou=" + ou + "&objectId=" + objectId + "&isPopup=1&objectType=" + objectType + "&uid=" + userId;
+	
+	PopupViewOUAchieved.Open();	
+
+}
+
+function ViewObjectResultsPopup( ou, objectId, objectType, objName ) {
+
+	var PopupActivity = new d2l_Popup();
+	PopupActivity.height = 500;
+	PopupActivity.width = 715;
+	if( objectType == COMPETENCY ){
+		PopupActivity.title = objName + " User Information";
+		PopupActivity.bodySource = "/d2l/lms/competencies/competency_user_information_popup.d2l";
+		PopupActivity.queryString = "ou=" + ou + "&competencyId=" + objectId + "&typeId=1&isPopup=1" ;
+		
+	} else if( objectType == LEARNINGOBJECTIVE ) {
+	
+		PopupActivity.title = objName + " User Information";
+		PopupActivity.bodySource = "/d2l/lms/competencies/competency_user_information_popup.d2l";
+		PopupActivity.queryString = "ou=" + ou + "&objectiveId=" + objectId + "&typeId=2&isPopup=1" ;
+		
+	} else {
+	
+		PopupActivity.title = objName + " Results";
+		PopupActivity.bodySource = "/d2l/lms/competencies/activity_results_popup.d2l";
+		PopupActivity.queryString = "ou=" + ou + "&activityId=" + objectId + "&isPopup=1" ;
+	}
+	
+	PopupActivity.AddCloseButton(true);
+	PopupActivity.Open();
+
+}
+
+							</script>
+							<div style="padding: 3px 0px 2px 0px;" id="z_j"><button type="button" class="d2l-hpg-opener" aria-expanded="true" onclick="UI.GC('z_j').Toggle();" data-opened-text="Hide Rubrics" data-closed-text="Show Rubrics"><d2l-icon icon="tier1:arrow-collapse"></d2l-icon><span>Hide Rubrics</span></button><div style="padding: 0.2em 0.2em 0.2em 24px;display: none;"><span class="di_s di_s_icon" ><d2l-icon icon="tier1:help" role="img" class="di_i" alt="" title="" style="width:18px;height:18px;"></d2l-icon></span></div></div><div style="margin: 10px 0 10px 10px;"><h2 class="dhdg_2 vui-heading-3">Rubric Name: Kaggle competition (complete)</h2><div class="dco" style="margin-top:0.9em;"><div class="dco_c"><div class="dco" id="z_k"><div class="dco_c"><d2l-rubric class="d2l-token-receiver" data-token-receiver-scope="*:*:*" href="https://4074172c-f3c7-48c3-b546-6907ca4e6d33.rubrics.api.brightspace.com/organizations/1705569/527871" outcomes-title-text="Learning Outcomes" outcomes-term="outcomes" error-logging-endpoint="https://logger.us-east-1.logging.brightspace.com/log/d2l_rubric/_WVa32hmYW0MFlWriKLRywAAAZ3ifzgm" data-rubric-mode="preview" data-origin-tool="assignment" read-only printable></d2l-rubric></div></div><table summary="" class="d_t" style="width:100%;"><tr><td class="d_tl d_tm d_tn"></td><td class="d_tl d_tm d_tw" style="padding:1.1em;"></td></tr></table></div></div></div><input type="hidden" name="actlist" id="z_l" /><div class="dco" style="margin-top:0.9em;"><div class="dco_c"></div></div><h2 class="dhdg_1 vui-heading-2">Submit</h2><div class="dco" style="margin-bottom:0.9em;"><div class="dco_c"><label>Text submission</label></div></div><div class="dco" id="z_m" style="display:none;margin-top:1.8em;margin-bottom:0.9em;"><div class="dco_c"><label id="z_n"><span class="ds_a">There was an error submitting your text or file to the folder. Please fill in the text submission or re-submit the files.</span></label></div></div><table class="d_FG" role="presentation"><tr><td style="width:15%;text-align:left;" class="fl_n fl_top"><span id="ctl_17" class="d2l-label d2l-field-label-empty"></span></td><td></td></tr><tr id="z_o"><td class="fct_w" colspan="2"></td></tr><tr><td style="width:15%;text-align:left;" class="fl_n fl_top"><label id="ctl_19" class="d2l-label"><span>Text Submission</span></label></td><td></td></tr><tr id="z_p"><td class="fct_w" colspan="2"><div id="z_q" /><span class="d2l-validator" id="d2l_1_1_815"></span>
+							<d2l-htmleditor id="REDT_comments" class="d2l-htmleditor-wc" data-d2l-htmlorgunitid="1705569" label="Text Submission" label-hidden height="214px" max-length="1048575" html=""><div class="d2l-htmleditor-files" data-d2l-scope="REDT_comments"></div><input type="hidden" name="REDT_comments$id" id="REDT_comments$id" value="REDT_comments" />
+							<input type="hidden" name="REDT_comments$htmlOrgUnitId" id="REDT_comments$htmlOrgUnitId" value="1705569" />
+							<input type="hidden" class="d2l-htmleditor-html" name="REDT_comments$html" id="REDT_comments$html" value="" /></d2l-htmleditor><input type="hidden" id="REDT_comments_hc" name="REDT_comments_hc" value="0" /></div></td></tr></table>
+							<input type="hidden" name="d2l_controlMap" value="[{&quot;btn_submit&quot;:[&quot;z_a&quot;,&quot;Button&quot;,[&quot;ShowLtiEULADialog();return false;&quot;],{},0,0],&quot;btn_close&quot;:[&quot;z_b&quot;,&quot;Button&quot;,[&quot;var n=new D2L.NavInfo();n.navigation=\u0027\\\/d2l\\\/lms\\\/dropbox\\\/user\\\/folders_list.d2l?isprv=0&amp;bp=0\u0027;Nav.Go(n, false, false);return false;&quot;],{},0,0],&quot;hid_confirmmessage&quot;:[&quot;z_c&quot;,&quot;Hidden&quot;,[1],{},0,1],&quot;hid_confirmwarning&quot;:[&quot;z_d&quot;,&quot;Hidden&quot;,[1],{},0,1],&quot;hid_dropboxid&quot;:[&quot;z_e&quot;,&quot;Hidden&quot;,[1],{},0,1],&quot;hid_hasstartedsubmission&quot;:[&quot;z_f&quot;,&quot;Hidden&quot;,[1],{},0,1],&quot;ctl_4&quot;:[&quot;z_g&quot;,&quot;HiddenPropertyGroup&quot;,[1,1,&quot;&quot;,0,0,[1,1],0],{},0,1],&quot;fld_instructions&quot;:[&quot;z_h&quot;,&quot;Field&quot;,[0,0,1,0],{},1,1],&quot;ctl_9&quot;:[&quot;z_i&quot;,&quot;Field&quot;,[],null,1,1],&quot;ctl_11&quot;:[&quot;z_j&quot;,&quot;HiddenPropertyGroup&quot;,[1,0,&quot;&quot;,0,0,[],1],{},0,1],&quot;c_rubricpreview&quot;:[&quot;z_k&quot;,&quot;Container&quot;,[0,1,1,[1,&quot;#999999&quot;,1],0,0,0,0,&quot;&quot;],{},0,1],&quot;hid_actlist&quot;:[&quot;z_l&quot;,&quot;Hidden&quot;,[1],{},0,1],&quot;ph_cantsubmitwithouttextorfile&quot;:[&quot;z_m&quot;,&quot;Container&quot;,[0,0,1,[1,&quot;#999999&quot;,1],0,0,0,0,&quot;&quot;],{},0,1],&quot;lbl_cantsubmitwithouttextorfile&quot;:[&quot;z_n&quot;,&quot;Label&quot;,[],{},0,1],&quot;ctl_16&quot;:[&quot;z_o&quot;,&quot;Field&quot;,[0,0,1,1],{},1,1],&quot;ctl_18&quot;:[&quot;z_p&quot;,&quot;Field&quot;,[0,0,1,1],{},1,1],&quot;redt_comments&quot;:[&quot;z_q&quot;,&quot;RichEdit&quot;,[&quot;REDT_comments&quot;],{},0,0],&quot;ctl_21&quot;:[&quot;z_r&quot;,&quot;ValidatorAnd&quot;,[[[&quot;ctl_22&quot;]]],{},0,1],&quot;ctl_22&quot;:[&quot;z_s&quot;,&quot;Validator&quot;,[&quot;D2L.Control.HtmlEditor.ValidateLengthDoesNotExceed&quot;,[&quot;REDT_comments&quot;,1048575],&quot;redt_comments&quot;,&quot;&quot;,&quot;Text Submission length cannot exceed 1048575 characters (including any hidden formatting characters)&quot;],{},0,1],&quot;ctl_messagearea&quot;:[&quot;z_t&quot;,&quot;MessageArea&quot;,[&quot;d_content_inner&quot;,&quot;d_page_header&quot;,0,[],null],{},0,0]},{}]" />
+							<input type="hidden" name="d2l_state" value="[{&quot;3&quot;:[&quot;grid&quot;,&quot;pagesize&quot;,&quot;htmleditor&quot;,&quot;hpg&quot;],&quot;1&quot;:[&quot;gridpagenum&quot;,&quot;search&quot;,&quot;pagenum&quot;],&quot;2&quot;:[&quot;lcs&quot;,&quot;gsf&quot;]},[[&quot;hpg&quot;,[[[&quot;ctl_4&quot;],&quot;&quot;,&quot;&quot;,&quot;hfgFolderInformation&quot;],[[&quot;ctl_11&quot;],&quot;&quot;,&quot;&quot;,&quot;activitiesPropertyGroup_2409408&quot;]]]]]" />
+							<input type="hidden" name="d2l_referrer" value="DKx1kILh1theSb4BFpVgjiWIMgVSCgX5" />
+						</div>
+					</form>
+				</div><d2l-floating-buttons style='margin-left: 5px;'>
+						<button type="button" primary class="d2l-button" id="z_a" style="float:left;" data-onclick="D2L.O(&quot;__gctl_2&quot;,0)();">Submit</button><button type="button" class="d2l-button" id="z_b" style="float:left;" data-onclick="D2L.O(&quot;__gctl_3&quot;,0)();">Cancel</button><div class="clear"></div>
+						</d2l-floating-buttons>
+</div>
+		</div>
+	</div>
+</div>
+</div>
+<div class="clear"></div>
+<script>
+	UI.Init();
+	D2L.OR["__gctl_1"] = {};
+	D2L.OR["__gctl_1"]["0"]="{\"_type\":\"func\",\"N\":\"D2L.PT.Auth.SessionTimeout.Init\",\"P\":[\"129043\",180,5,{\"_type\":\"id\",\"Value\":\"d2l_sessionExpiryWarning\"},\"d2l_sessionExpiryAlert\",\"d2l_sessionExpiryCheck\",{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Rpc.ConnectObject\",\"P\":[\"POST\",{\"_type\":\"url\",\"Url\":\"\/d2l\/lp\/auth\/session\/extend\"}],\"D\":true},{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Desktop.MasterPages.Dialog.OpenHelper\",\"P\":[{\"_type\":\"call\",\"N\":\"D2L.LP.Web.UI.Html.Dom.GetActiveElement\"},{\"_type\":\"url\",\"Url\":\"\/d2l\/lp\/auth\/session\/Expired?isLogout=0&isUsernamePasswordLogin=0&userId=129043\"}],\"D\":true},{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Desktop.MasterPages.Dialog.OpenHelper\",\"P\":[{\"_type\":\"call\",\"N\":\"D2L.LP.Web.UI.Html.Dom.GetActiveElement\"},{\"_type\":\"url\",\"Url\":\"\/d2l\/lp\/auth\/session\/Expired?isLogout=1&isUsernamePasswordLogin=0&userId=129043\"}],\"D\":true},{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Desktop.MasterPages.Dialog.ConfirmDialog\",\"P\":[null,{\"_type\":\"id\",\"Value\":\"d2l_1_0_222\"},\"New User Session\",\"\",\"The current user session has changed, so the links and content on this page may not behave as expected.\",\"OK\",\"\",true,false,false,true,false],\"D\":true},{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Desktop.MasterPages.Dialog.Confirm.Abort\",\"P\":[{\"_type\":\"id\",\"Value\":\"d2l_1_0_222\"}]}]}";
+	D2L.O("__gctl_1",0)()
+	D2L.OR["__gctl_1"]["1"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.Authentication.Xsrf.Init\",\"P\":[\"d2l_referrer\",\"DKx1kILh1theSb4BFpVgjiWIMgVSCgX5\",-593750755]}";
+	D2L.O("__gctl_1",1)()
+	D2L.OR["__gctl_1"]["2"]="{\"_type\":\"func\",\"N\":\"D2L.LP.ActivityBar.Init\",\"P\":[{\"_type\":\"url\",\"Url\":\"\/d2l\/activityFeed\/checkForNewAlerts\"},120]}";
+	D2L.O("__gctl_1",2)()
+	D2L.OR["__gctl_1"]["3"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Desktop.Controls.MessageArea.Init\",\"P\":[\"d2l_messagearea\",{\"_type\":\"url\",\"Url\":\"\/d2l\/lp\/validation\/errors\"}]}";
+	D2L.O("__gctl_1",3)()
+	D2L.OR["__gctl_1"]["4"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Globalization.Locale.Init\",\"P\":[{\"_type\":\"anon\",\"DecimalSeparator\":\".\",\"GroupSeparator\":\",\",\"NumberNegativePattern\":1,\"PercentPositivePattern\":0,\"PercentNegativePattern\":0,\"PercentSymbol\":\"%\",\"NegativeSign\":\"-\",\"NativeDigits\":[\"0\",\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\"],\"UseNativeDigits\":false,\"GroupSizes\":[0],\"IntegerRegex\":\"^([\\\\(-]*(([01234567890123456789]+))[\\\\)-]*)$|^([\\\\(-]*[01234567890123456789]+[\\\\)-]*)$\",\"DecimalRegex\":\"^([\\\\(-]*(([01234567890123456789]+))(\\\\.[01234567890123456789]+)?[\\\\)-]*)$|^([\\\\(-]*[01234567890123456789]*\\\\.?[01234567890123456789]+[\\\\)-]*)$\"},{\"_type\":\"anon\",\"InputDateFormat\":\"M\/d\/yyyy\",\"Is24HourClock\":false,\"NativeDigits\":[\"0\",\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\"],\"UseNativeDigits\":false,\"TimeFormat\":\"h:mm tt\",\"AmDesignator\":\"AM\",\"PmDesignator\":\"PM\",\"FirstDayOfWeek\":0,\"ShortMonthNames\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\",\"\"],\"LongMonthNames\":[\"January\",\"February\",\"March\",\"April\",\"May\",\"June\",\"July\",\"August\",\"September\",\"October\",\"November\",\"December\",\"\"],\"ShortDayOfWeekNames\":[\"Sun\",\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\",\"Sat\"]},{\"_type\":\"anon\",\"TextDirection\":1},{\"_type\":\"anon\",\"Culture\":\"en-US\"},{\"_type\":\"anon\",\"JustNow\":\"just now\",\"OneMinuteAgo\":\"1 minute ago\",\"TwoMinutesAgo\":\"2 minutes ago\",\"MinutesAgoMany\":\"[0] minutes ago\",\"OneHourAgo\":\"1 hour ago\",\"TwoHoursAgo\":\"2 hours ago\",\"ManyHoursAgo\":\"[0] hours ago\",\"YesterdayTime\":\"yesterday at [0]\",\"DayOfWeekTime\":\"[0] at [1]\",\"MonthDayTime\":\"[0] at [1]\",\"Now\":{\"_type\":\"D2L.LocalDateTime\",\"Year\":2026,\"Month\":5,\"Day\":1,\"Hour\":0,\"Minute\":44,\"Second\":41,\"Millisecond\":466}}]}";
+	D2L.O("__gctl_1",4)()
+	D2L.OR["__gctl_1"]["5"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Rpc.Initialize\",\"P\":[{\"_type\":\"url\",\"Url\":\"\/d2l\/login?target=%2fd2l%2flms%2fdropbox%2fuser%2ffolder_submit_files.d2l%3fdb%3d2409408%26grpid%3d0%26isprv%3d0%26bp%3d0%26ou%3d1705569&sessionExpired=1\"},\"Error: unable to complete your request.\",{\"_type\":\"D2L.LP.Util.Dictionary\"},{\"_type\":\"D2L.LP.Util.Dictionary\",\"flash\":{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.FlashMessages.RpcReceivePayloadProvider\"},\"session\":{\"_type\":\"func\",\"N\":\"D2L.PT.Auth.SessionTimeout.RpcReceivePayloadProvider\"},\"messageArea\":{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Desktop.Controls.MessageArea.RpcReceivePayloadProvider\"},\"OR\":{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.ObjectRepository.RpcReceivePayloadProvider\"},\"JS\":{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.JavaScript.RpcReceiveJsPayloadProvider\"},\"CSS\":{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.JavaScript.RpcReceiveCssPayloadProvider\"},\"BSI\":{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Bsi.RpcReceiveJsPayloadProvider\"},\"ariaMessages\":{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Aria.RpcReceivePayloadProvider\"}}]}";
+	D2L.O("__gctl_1",5)()
+	D2L.OR["__gctl_1"]["6"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Desktop.Controls.InlineHelp.Init\",\"P\":[{\"_type\":\"url\",\"Url\":\"\/d2l\/lp\/inlineHelp\/1705569\/help\"}]}";
+	D2L.O("__gctl_1",6)()
+	D2L.OR["__gctl_2"] = {};
+	D2L.OR["__gctl_2"]["0"]="{\"_type\":\"func\",\"N\":\"D2L.JavaScriptFunctionOnClickAdapter\",\"P\":[\"\"]}";
+	D2L.OR["__gctl_3"] = {};
+	D2L.OR["__gctl_3"]["0"]="{\"_type\":\"func\",\"N\":\"D2L.JavaScriptFunctionOnClickAdapter\",\"P\":[\"\"]}";
+	D2L.OR["d2l_1_1_815"] = {};
+	D2L.OR["d2l_1_1_815"]["0"]="[\"REDT_comments\",{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Desktop.Controls.HtmlEditor.ValidateLengthDoesNotExceed\",\"P\":[{\"_type\":\"id\",\"Value\":\"REDT_comments\"},1048575]},\"Text Submission length cannot exceed 1048575 characters (including any hidden formatting characters)\",null]";
+	D2L.OR["d2l_1_2_279"] = {};
+	D2L.OR["d2l_1_2_279"]["0"]="{\"_type\":\"D2L.LP.Web.UI.Html.PartialRendering.PartialHtmlRenderContext\",\"HeadingLevel\":2,\"ValidClassNames\":[],\"Scope\":\"\"}";
+	D2L.OR["d2l_1_3_943"] = {};
+	D2L.OR["d2l_1_3_943"]["0"]="{\"_type\":\"D2L.LP.Web.UI.Html.PartialRendering.PartialHtmlRenderContext\",\"HeadingLevel\":2,\"ValidClassNames\":[],\"Scope\":\"\"}";
+	D2L.OR["d2l_1_4_636"] = {};
+	D2L.OR["d2l_1_4_636"]["0"]="{\"_type\":\"D2L.LP.Web.UI.Html.PartialRendering.PartialHtmlRenderContext\",\"HeadingLevel\":2,\"ValidClassNames\":[],\"Scope\":\"\"}";
+	D2L.OR["d2l_1_5_889"] = {};
+	D2L.OR["d2l_1_5_889"]["0"]="{\"_type\":\"D2L.LP.Web.UI.Html.PartialRendering.PartialHtmlRenderContext\",\"HeadingLevel\":2,\"ValidClassNames\":[],\"Scope\":\"\"}";
+	D2L.OR["__gctl_23"] = {};
+	D2L.OR["__gctl_23"]["0"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.ReturnPoints.Set\",\"P\":[\"D2L.UXP.Profile.129043\"]}";
+	D2L.OR["__gctl_23"]["1"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.ReturnPoints.Set\",\"P\":[\"D2L.LP.Notification.Settings.1705569\"]}";
+	D2L.OR["__gctl_23"]["2"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.ReturnPoints.Set\",\"P\":[\"D2L.UXP.Preferences.1705569\"]}";
+	D2L.OR["__gctl_23"]["3"]="{\"_type\":\"pipe\",\"P\":[{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Rpc.Connect\",\"P\":[\"POST\",{\"_type\":\"call\",\"N\":\"D2L.LP.Web.Mvc.RouteLocation.Create\",\"P\":[\"\/d2l\/lp\/personalTools\/{orgUnitId}\/dropdownpartial\/updateLanguage\",{\"_type\":\"D2L.LP.Util.Dictionary\",\"newLocaleId\":{\"_type\":\"call\",\"N\":\"D2L.LP.Web.UI.Desktop.MasterPages.Dialog.Open\",\"P\":[{\"_type\":\"id\",\"Value\":\"LocaleLinkId\"},{\"_type\":\"url\",\"Url\":\"\/d2l\/lp\/personalTools\/1705569\/dropdownpartial\/language?currentLocaleId=0\"}],\"D\":true}},{\"_type\":\"D2L.LP.Util.Dictionary\",\"action\":\"LanguageDialog\"}]}],\"D\":true},{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.ReloadPage\"}]}";
+	D2L.OR["__gctl_23"]["4"]="{\"_type\":\"func\",\"N\":\"D2L.PT.Auth.Logout\",\"P\":[\"\/d2l\/logout\"]}";
+	D2L.OR["d2l_1_7_22"] = {};
+	D2L.OR["d2l_1_7_22"]["0"]="{\"_type\":\"D2L.LP.Web.UI.Html.PartialRendering.PartialHtmlRenderContext\",\"HeadingLevel\":2,\"ValidClassNames\":[],\"Scope\":\"\"}";
+	D2L.OR["d2l_1_8_71"] = {};
+	D2L.OR["d2l_1_8_71"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=ARIZ_LTC1-1460667&srcou=6725\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=ARIZ_LTC1-1460667&srcou=6725\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_9_236"] = {};
+	D2L.OR["d2l_1_9_236"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-11685467&srcou=6725\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-11685467&srcou=6725\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_10_754"] = {};
+	D2L.OR["d2l_1_10_754"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"https:\/\/d2l.arizona.edu\/shared\/D2L-VT\/voicethread_sunset.html\",{\"_type\":\"url\",\"Url\":\"https:\/\/d2l.arizona.edu\/shared\/D2L-VT\/voicethread_sunset.html\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_11_587"] = {};
+	D2L.OR["d2l_1_11_587"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"http:\/\/help.d2l.arizona.edu\/\",{\"_type\":\"url\",\"Url\":\"http:\/\/help.d2l.arizona.edu\/\"},900,900,true,true,null,true]}";
+	D2L.OR["d2l_1_12_354"] = {};
+	D2L.OR["d2l_1_12_354"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=6725&type=coursefile&fileId=D2L-EmailLandingPage%2fUA_Email.html\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=6725&type=coursefile&fileId=D2L-EmailLandingPage%2fUA_Email.html\"},720,480,true,true,null,true]}";
+	D2L.OR["d2l_1_13_734"] = {};
+	D2L.OR["d2l_1_13_734"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-9812152&srcou=6725\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-9812152&srcou=6725\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_14_868"] = {};
+	D2L.OR["d2l_1_14_868"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"https:\/\/forum.hlt.arizona.edu\/#narrow\/channel\/74-ling-539-inperson-sp2026\",{\"_type\":\"url\",\"Url\":\"https:\/\/forum.hlt.arizona.edu\/#narrow\/channel\/74-ling-539-inperson-sp2026\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_15_325"] = {};
+	D2L.OR["d2l_1_15_325"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=ARIZ_LTC1-1460667&srcou=6725\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=ARIZ_LTC1-1460667&srcou=6725\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_16_881"] = {};
+	D2L.OR["d2l_1_16_881"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-11685467&srcou=6725\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-11685467&srcou=6725\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_17_525"] = {};
+	D2L.OR["d2l_1_17_525"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"https:\/\/d2l.arizona.edu\/shared\/D2L-VT\/voicethread_sunset.html\",{\"_type\":\"url\",\"Url\":\"https:\/\/d2l.arizona.edu\/shared\/D2L-VT\/voicethread_sunset.html\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_18_650"] = {};
+	D2L.OR["d2l_1_18_650"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"http:\/\/help.d2l.arizona.edu\/\",{\"_type\":\"url\",\"Url\":\"http:\/\/help.d2l.arizona.edu\/\"},900,900,true,true,null,true]}";
+	D2L.OR["d2l_1_19_280"] = {};
+	D2L.OR["d2l_1_19_280"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=6725&type=coursefile&fileId=D2L-EmailLandingPage%2fUA_Email.html\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=6725&type=coursefile&fileId=D2L-EmailLandingPage%2fUA_Email.html\"},720,480,true,true,null,true]}";
+	D2L.OR["d2l_1_20_314"] = {};
+	D2L.OR["d2l_1_20_314"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-9812152&srcou=6725\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-9812152&srcou=6725\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_21_181"] = {};
+	D2L.OR["d2l_1_21_181"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"https:\/\/forum.hlt.arizona.edu\/#narrow\/channel\/74-ling-539-inperson-sp2026\",{\"_type\":\"url\",\"Url\":\"https:\/\/forum.hlt.arizona.edu\/#narrow\/channel\/74-ling-539-inperson-sp2026\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_22_534"] = {};
+	D2L.OR["d2l_1_22_534"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=ARIZ_LTC1-1460667&srcou=6725\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=ARIZ_LTC1-1460667&srcou=6725\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_23_86"] = {};
+	D2L.OR["d2l_1_23_86"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-11685467&srcou=6725\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-11685467&srcou=6725\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_24_383"] = {};
+	D2L.OR["d2l_1_24_383"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"https:\/\/d2l.arizona.edu\/shared\/D2L-VT\/voicethread_sunset.html\",{\"_type\":\"url\",\"Url\":\"https:\/\/d2l.arizona.edu\/shared\/D2L-VT\/voicethread_sunset.html\"},0,0,true,true,null,true]}";
+	D2L.OR["d2l_1_25_33"] = {};
+	D2L.OR["d2l_1_25_33"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"http:\/\/help.d2l.arizona.edu\/\",{\"_type\":\"url\",\"Url\":\"http:\/\/help.d2l.arizona.edu\/\"},900,900,true,true,null,true]}";
+	D2L.OR["d2l_1_26_324"] = {};
+	D2L.OR["d2l_1_26_324"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=6725&type=coursefile&fileId=D2L-EmailLandingPage%2fUA_Email.html\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=6725&type=coursefile&fileId=D2L-EmailLandingPage%2fUA_Email.html\"},720,480,true,true,null,true]}";
+	D2L.OR["d2l_1_27_767"] = {};
+	D2L.OR["d2l_1_27_767"]["select"]="{\"_type\":\"func\",\"N\":\"D2L.LP.Web.UI.Html.Dom.OpenWindow\",\"P\":[\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-9812152&srcou=6725\",{\"_type\":\"url\",\"Url\":\"\/d2l\/common\/dialogs\/quickLink\/quickLink.d2l?ou=1705569&type=lti&rcode=Arizona-9812152&srcou=6725\"},0,0,true,true,null,true]}";
+	var isTextFileSubmission = false; 
+	var hasConfirm = false;
+	var hasSingleFileConfirm = false;
+
+</script>
+<script>D2L.LP.Web.UI.Html.Bsi.Init('prod', 'https://s.brightspace.com/lib/bsi/2026.4.226/', ['unbundled/floating-buttons.js','unbundled/icon.js','unbundled/html-block.js','unbundled/d2l-rubric.js','unbundled/htmleditor.js','unbundled/navigation.js','unbundled/navigation-main-header.js','unbundled/navigation-button-icon.js','unbundled/navigation-link-icon.js','unbundled/navigation-separator.js','unbundled/navigation-link-image.js','unbundled/navigation-dropdown-button-icon.js','unbundled/dropdown-content.js','unbundled/navigation-dropdown-button-custom.js','unbundled/d2l-profile-image-base.js','unbundled/navigation-main-footer.js','unbundled/dropdown.js','unbundled/dropdown-menu.js','unbundled/menu.js','unbundled/menu-item.js','unbundled/menu-item-link.js','unbundled/navigation-band.js','unbundled/button-icon.js','unbundled/menu-item-separator.js','unbundled/breadcrumbs.js','unbundled/breadcrumb.js','unbundled/breadcrumb-current-page.js']);</script>
+</body>
+</html>
